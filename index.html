@@ -1,0 +1,1256 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img0.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img1.png">
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzA2MDYwNiIsImNhdGVnb3JpZXMiOlsic29jaWFsIiwiZW50ZXJ0YWlubWVudCJdLCJkZXNjcmlwdGlvbiI6IlRNSCBUQVBVIOKAlCBUYW5iaXIgTWFobXVkIEhvcXVlICjgpqTgpr7gpqjgpqzgp4DgprAg4Kau4Ka+4Ka54Kau4KeB4KamIOCmueCmlSkuIE1hcmtldGluZyBPZmZpY2VyLCBBcmFmYXQgSG9zcGl0YWwsIE1hdGhiYXJpYSwgUGlyb2pwdXIuIFBob3RvcywgRmFjZWJvb2sgcG9zdHMsIGNhcmVlciBhbmQgY29udGFjdCDigJQgRW5nbGlzaCAvIOCmrOCmvuCmguCmsuCmvuClpCIsImRpciI6Imx0ciIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwiaWNvbnMiOlt7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjE5MngxOTIiLCJzcmMiOiJhcHAtaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6ImFwcC1pY29uLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJwdXJwb3NlIjoibWFza2FibGUiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJhcHAtaWNvbi1tYXNrYWJsZS01MTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9XSwiaWQiOiIuLi8iLCJsYW5nIjoiYm4iLCJuYW1lIjoiVE1IIFRhcHUg4oCUIFRhbmJpciBNYWhtdWQgSG9xdWUiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0LXByaW1hcnkiLCJzY29wZSI6Ii4uLyIsInNob3J0X25hbWUiOiJUTUggVGFwdSIsInN0YXJ0X3VybCI6Ii4uLyIsInRoZW1lX2NvbG9yIjoiIzA2MDYwNiJ9">
+<meta name="theme-color" content="#060606">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TMH Tapu">
+<meta name="application-name" content="TMH Tapu">
+<title>TMH TAPU — Tanbir Mahmud Hoque | তানবীর মাহমুদ হক</title>
+<meta name="description" content="TMH TAPU — Tanbir Mahmud Hoque (তানবীর মাহমুদ হক). Marketing Officer, Arafat Hospital, Mathbaria, Pirojpur. Hospital branding, telecom site power, design, video and photos. English / বাংলা।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800;900&family=Hind+Siliguri:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060606;--panel:#0e0e0e;--panel2:#141414;--line:#262626;
+  --ink:#f5f3ec;--muted:#b8b4a8;--faint:#7d7a70;
+  --yellow:#ffd500;--yellow-dim:#c9a800;
+  --tan:var(--yellow);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo","Hind Siliguri",system-ui,sans-serif;line-height:1.65;overflow-x:hidden;
+  padding:64px 0 calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+body[data-lang="bn"]{font-family:"Hind Siliguri","Archivo",system-ui,sans-serif}
+body[data-lang="bn"] .en{display:none!important}
+body[data-lang="en"] .bn{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:44px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto;position:relative;z-index:1}
+h1,h2,h3,h4{margin:0;line-height:1.12}
+::selection{background:var(--yellow);color:#000}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.mono{font-family:"Space Mono","Hind Siliguri",monospace}
+.tan{color:var(--yellow)}
+
+/* floating outline icons — one colour only (yellow / white), behind all content */
+.icon-bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;--iscale:1}
+.icon-bg span{position:absolute;line-height:0;user-select:none;
+  width:calc(var(--s) * var(--iscale));height:calc(var(--s) * var(--iscale));opacity:var(--o);
+  animation:iconFloat var(--d) ease-in-out var(--dl) infinite alternate;will-change:transform}
+.icon-bg svg{display:block;width:100%;height:100%}
+@keyframes iconFloat{
+  from{transform:translate3d(calc(var(--sw) * -1),16px,0) rotate(calc(var(--r) * -1))}
+  to{transform:translate3d(var(--sw),-20px,0) rotate(var(--r))}}
+@media(max-width:620px){
+  .icon-bg{--iscale:.68}
+  .icon-bg span:nth-child(3n){opacity:calc(var(--o) * .55)}
+}
+
+/* camera viewfinder corners, like the poster */
+.hud{position:fixed;inset:76px 14px 14px;z-index:40;pointer-events:none}
+.hud i{position:absolute;width:26px;height:26px;border:3px solid var(--yellow)}
+.hud .tl{top:0;left:0;border-right:0;border-bottom:0}
+.hud .tr{top:0;right:0;border-left:0;border-bottom:0}
+.hud .bl{bottom:0;left:0;border-right:0;border-top:0}
+.hud .br{bottom:0;right:0;border-left:0;border-top:0}
+@media(max-width:620px){.hud{inset:70px 8px 8px}.hud i{width:18px;height:18px;border-width:2.5px}}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(6,6,6,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{width:min(1240px,100% - 32px);margin-inline:auto;display:flex;align-items:center;gap:16px;padding:10px 0}
+.nav-brand{font-family:"Anton",sans-serif;font-size:1.3rem;text-decoration:none;letter-spacing:.04em;color:var(--ink)}
+.nav-brand em{font-style:normal;color:var(--yellow)}
+.nav-links{display:flex;gap:2px;margin-inline:auto}
+.nav-links a{text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:8px 11px;border-radius:999px;color:var(--muted)}
+.nav-links a:hover{color:var(--yellow)}
+.lang-toggle{display:inline-flex;gap:2px;border:1.5px solid var(--yellow);border-radius:999px;padding:2px;background:#000}
+.lang-toggle button{border:0;background:transparent;font-weight:800;font-size:.84rem;border-radius:999px;padding:5px 13px;min-height:34px;color:var(--muted)}
+.lang-toggle button[aria-pressed="true"]{background:var(--yellow);color:#000}
+@media(max-width:860px){.nav-links a:nth-child(2){display:none}}
+@media(max-width:620px){.nav-links{display:none}.nav-in{justify-content:space-between}}
+
+/* ---------- hero : warped poster type on black ---------- */
+.hero{position:relative;padding:clamp(26px,4.5vw,56px) 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(210px,.7fr);
+  gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.hero-copy{min-width:0;position:relative}
+.type-block{position:absolute;inset:6% -4% auto 2%;z-index:0;color:rgba(245,243,236,.34);
+  font-family:"Space Mono",monospace;font-size:.66rem;line-height:1.9;letter-spacing:.14em;text-transform:uppercase;
+  text-align:justify;pointer-events:none;user-select:none}
+.giant{font-family:"Anton",sans-serif;color:#fff;line-height:.82;letter-spacing:.005em;
+  text-align:left;user-select:none;position:relative;z-index:1;text-transform:uppercase}
+.giant .row{display:block;white-space:nowrap}
+.giant .row1{font-size:clamp(5.2rem,18.5vw,15.5rem)}
+.giant .row2{font-size:clamp(5.2rem,18.5vw,15.5rem);margin-left:.14em;margin-top:.015em}
+.giant span{display:inline-block}
+.giant .r1{transform:rotate(-4deg) skewY(-3deg) scaleY(1.12)}
+.giant .r2{transform:rotate(3deg) skewY(4deg) translateY(-.045em) scaleY(.94)}
+.giant .r3{transform:rotate(-2deg) skewY(-5deg) scaleY(1.16)}
+.giant .r4{transform:rotate(4deg) skewY(3deg) translateY(.02em) scaleY(1.05)}
+.giant .r5{transform:rotate(-5deg) skewY(-4deg) translateY(-.03em) scaleY(.92)}
+.giant .r6{transform:rotate(2deg) skewY(5deg) scaleY(1.14)}
+.giant .yr{font-size:.26em;color:var(--yellow);vertical-align:1.15em;margin-left:.12em;transform:rotate(6deg)}
+.hero-hud{position:absolute;z-index:2;color:var(--yellow);font-family:"Space Mono",monospace;font-weight:700;
+  font-size:.8rem;letter-spacing:.12em;line-height:1.7;text-transform:uppercase}
+.hero-hud.cam{top:16px;right:2%;text-align:right;writing-mode:vertical-rl}
+.hero-hud.exp{left:-6px;bottom:38%;writing-mode:vertical-rl;transform:rotate(180deg)}
+.hero .ring{position:absolute;z-index:0;border:5px solid var(--yellow);border-radius:50%;
+  width:clamp(90px,13vw,170px);aspect-ratio:1;top:2px;right:16%;opacity:.95}
+.hero .ring::after{content:"";position:absolute;inset:16%;border:2px solid var(--yellow);border-radius:50%}
+.smiley{width:clamp(40px,5vw,58px);height:auto;color:var(--yellow)}
+.hero-smileys{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:26px}
+.hero-smileys>*{flex:none}
+.hero-smileys .arrow{color:var(--yellow);font-size:2rem;font-weight:900;line-height:1}
+.battery{display:inline-flex;align-items:center;gap:3px}
+.battery i{display:block;width:34px;height:17px;border:2.5px solid var(--yellow);border-radius:3px;position:relative}
+.battery i::before{content:"";position:absolute;inset:2px;right:9px;background:var(--yellow)}
+.battery i::after{content:"";position:absolute;right:-7px;top:3px;width:3.5px;height:7px;background:var(--yellow);border-radius:2px}
+.hex-badge{display:grid;place-items:center;width:76px;height:84px;background:var(--yellow);color:#000;
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  font-family:"Anton",sans-serif;font-size:1.05rem;letter-spacing:.05em;text-align:center;line-height:1.05}
+.hero-portrait{width:min(350px,100%);margin:0;justify-self:end;position:relative}
+.hero-portrait img{width:100%;mix-blend-mode:screen;filter:contrast(1.05)}
+.hero-portrait figcaption{font-family:"Space Mono","Hind Siliguri",monospace;color:var(--yellow);
+  font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:right;margin-top:6px}
+.vert-text{position:absolute;right:-8px;top:6%;writing-mode:vertical-rl;color:var(--yellow);
+  font-family:"Space Mono","Hind Siliguri",monospace;font-weight:700;font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;z-index:2}
+.manifesto{margin-top:34px;color:var(--yellow);font-family:"Space Mono","Hind Siliguri",monospace;
+  font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1.85;font-size:.92rem}
+.manifesto .dim{color:var(--ink)}
+.hero-name{margin-top:clamp(30px,4vw,44px);padding-top:20px;border-top:2px solid var(--yellow);
+  display:flex;flex-wrap:wrap;gap:8px 34px;align-items:baseline;justify-content:space-between}
+.hero-name .who{color:var(--yellow);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(.85rem,2vw,1.1rem)}
+.hero-name .role{font-weight:700;color:var(--muted);font-size:clamp(.95rem,2vw,1.1rem)}
+.hero-name .role b{color:var(--ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;border-radius:999px;
+  padding:12px 28px;border:2px solid var(--yellow);min-height:50px;transition:transform .18s ease,background .18s ease,color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-black{background:var(--yellow);color:#000}
+.btn-black:hover{background:#ffe14d}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#4a4a44}
+.btn-ghost:hover{border-color:var(--yellow);color:var(--yellow)}
+.hero-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;border-top:2px solid var(--ink)}
+.stat{padding:16px 18px 6px 0}
+.stat small{display:block;font-family:"Space Mono","Hind Siliguri",monospace;font-size:.7rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--yellow)}
+.stat b{font-size:.98rem;line-height:1.45;display:block;margin-top:4px}
+@media(max-width:900px){.hero-stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}}
+@media(max-width:720px){
+  .hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(112px,.8fr);gap:12px}
+  .giant .row1,.giant .row2{font-size:clamp(3.6rem,16.5vw,6.4rem)}
+  .hero-portrait{width:100%}
+  .type-block{display:none}
+  .hero-hud.cam{display:none}
+  .vert-text{display:none}
+  .hero .ring{top:0;right:6%}
+  .hero-name{margin-top:24px}
+}
+
+/* ---------- section scaffolding ---------- */
+section{padding:clamp(56px,8vw,96px) 0 0;position:relative}
+.sec-kicker{font-family:"Space Mono","Hind Siliguri",monospace;font-size:.76rem;font-weight:700;text-transform:uppercase;
+  letter-spacing:.18em;color:var(--yellow);display:flex;align-items:center;gap:14px}
+.sec-kicker::before{content:"→";font-size:1.05rem}
+.sec-kicker::after{content:"";flex:1;border-top:1.5px solid var(--line)}
+.outline-head{font-family:"Anton","Hind Siliguri",sans-serif;text-transform:uppercase;line-height:.95;
+  font-size:clamp(3rem,9.5vw,7.6rem);letter-spacing:.01em;color:transparent;-webkit-text-stroke:2px #8f8a7a;
+  position:relative;margin-top:10px;white-space:nowrap}
+body[data-lang="bn"] .outline-head{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.outline-head .fill{color:#fff;-webkit-text-stroke:0}
+.sec-lead{color:var(--muted);max-width:42rem;margin:16px 0 0;font-size:1.05rem;font-weight:600}
+
+/* ---------- intro / about ---------- */
+.intro-grid{display:grid;grid-template-columns:300px 1fr;gap:clamp(30px,5vw,70px);margin-top:44px;align-items:start}
+.idcard-wrap{position:relative;padding-top:96px}
+.lanyard{position:absolute;top:0;left:50%;width:150px;height:118px;transform:translateX(-50%) rotate(-4deg);pointer-events:none}
+.lanyard::before,.lanyard::after{content:"";position:absolute;top:-14px;width:13px;height:132px;background:linear-gradient(180deg,#ffe14d,var(--yellow-dim));
+  border:1px solid #8a7300;border-radius:4px}
+.lanyard::before{left:8px;transform:rotate(24deg);transform-origin:top center}
+.lanyard::after{right:8px;transform:rotate(-24deg);transform-origin:top center}
+.lanyard .clip{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:34px;height:26px;background:#222;
+  border:1.5px solid #555;border-radius:5px;z-index:2}
+.lanyard .clip::after{content:"";position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);width:14px;height:14px;
+  border:3px solid #888;border-top:0;border-radius:0 0 10px 10px}
+.idcard{background:#f5f3ec;color:#111;border-radius:16px;padding:14px 14px 16px;transform:rotate(-5deg);
+  box-shadow:14px 18px 0 rgba(255,213,0,.9)}
+.idcard img{border-radius:9px;width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:center 14%}
+.idcard .id-name{font-family:"Anton",sans-serif;font-size:1.45rem;margin-top:12px;line-height:1.1;letter-spacing:.03em}
+.idcard .id-role{color:#8a7300;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
+.idcard .barcode{margin-top:12px;height:26px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 5px,#111 5px 8px,transparent 8px 11px,#111 11px 12px,transparent 12px 16px)}
+.hi{font-family:"Anton","Hind Siliguri",sans-serif;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.05;text-transform:uppercase}
+body[data-lang="bn"] .hi{font-family:"Hind Siliguri",sans-serif;font-weight:700;text-transform:none}
+.hi .tan{color:var(--yellow)}
+.intro-copy p{color:var(--muted);margin:16px 0 0;font-size:1.02rem;max-width:46rem}
+.intro-copy b{color:var(--ink)}
+.about-points{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;max-width:52rem}
+.about-points li{display:flex;gap:11px;align-items:flex-start;font-weight:600;color:var(--muted);font-size:.98rem}
+.about-points .sq{flex:none;width:11px;height:11px;margin-top:8px;background:var(--yellow)}
+.about-points li:nth-child(2) .sq{background:#fff}
+.about-points li:nth-child(3) .sq{background:transparent;border:2.5px solid var(--yellow)}
+.about-points li:nth-child(4) .sq{border-radius:50%}
+@media(max-width:900px){.intro-grid{grid-template-columns:1fr}.idcard-wrap{max-width:320px;margin-inline:auto;width:100%}.about-points{grid-template-columns:1fr}}
+
+/* three columns */
+.cols3{display:grid;grid-template-columns:1.15fr 1fr .95fr;gap:clamp(28px,4.5vw,60px);margin-top:64px}
+.col h3{font-size:.95rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding-bottom:12px;border-bottom:2px solid var(--yellow);margin-bottom:20px}
+.entry{margin-bottom:24px}
+.entry h4{font-size:1.06rem;font-weight:800;line-height:1.35}
+.entry .when{color:var(--yellow);font-weight:800;font-size:.85rem;font-family:"Space Mono","Hind Siliguri",monospace}
+.entry p{color:var(--muted);margin:4px 0 0;font-size:.95rem;font-weight:500}
+.entry p b{color:var(--ink)}
+.contact-lines{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.contact-lines li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:.97rem;overflow-wrap:anywhere}
+.contact-lines .ic{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:.82rem}
+.contact-lines a{text-decoration:none;border-bottom:2px solid #4a4430}
+.contact-lines a:hover{border-color:var(--yellow);color:var(--yellow)}
+.softwares{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px}
+.softwares span{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:.8rem;letter-spacing:.02em}
+.sw-canva{background:#00a8b0}.sw-capcut{background:#2a2a2a;border:1.5px solid #555}.sw-ai{background:#7c5cd6}.sw-sheets{background:#1faa59}.sw-replit{background:#f26207}.sw-blogger{background:#ff8000}
+.soft-note{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:12px}
+@media(max-width:900px){.cols3{grid-template-columns:1fr;gap:40px}}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1.5px solid var(--line)}
+.fact{padding:18px 20px 16px 0;border-bottom:1.5px solid var(--line)}
+.fact small{display:block;font-family:"Space Mono","Hind Siliguri",monospace;font-size:.7rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.14em;color:var(--yellow)}
+.fact b{font-size:1rem;line-height:1.45;display:block;margin-top:4px}
+.fact a{color:var(--ink);text-decoration:none;border-bottom:2px solid #4a4430;overflow-wrap:anywhere}
+.fact a:hover{border-color:var(--yellow);color:var(--yellow)}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.facts{grid-template-columns:1fr}}
+
+/* skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.skills span{border:1.5px solid #4a4a44;border-radius:999px;padding:7px 17px;font-weight:700;font-size:.92rem;background:transparent;color:var(--ink)}
+.skills span:nth-child(4n+1){background:var(--yellow);border-color:var(--yellow);color:#000}
+.skills span:nth-child(4n+3){border-color:var(--yellow);color:var(--yellow)}
+.subhead{font-family:"Anton","Hind Siliguri",sans-serif;font-size:clamp(1.8rem,3.6vw,2.6rem);margin-top:64px;text-transform:uppercase}
+body[data-lang="bn"] .subhead{font-family:"Hind Siliguri",sans-serif;font-weight:700;text-transform:none}
+.subhead .tan{color:var(--yellow)}
+
+/* ---------- my world ---------- */
+.loves{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.love{border:1.5px solid var(--line);border-radius:18px;padding:24px;background:var(--panel);position:relative}
+.love:hover{border-color:var(--yellow)}
+.love .no{font-family:"Anton",sans-serif;color:transparent;-webkit-text-stroke:1.5px #57544a;font-size:2.6rem;line-height:1;position:absolute;top:16px;right:20px}
+.love .ic{width:46px;height:46px;border-radius:14px;background:var(--yellow);display:grid;place-items:center;margin-bottom:15px;color:#000}
+.love .ic svg{width:22px;height:22px}
+.love h3{font-size:1.16rem;font-weight:800;max-width:82%}
+.love p{color:var(--muted);margin:7px 0 0;font-size:.96rem;font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.step{border-top:3px solid var(--yellow);padding-top:18px}
+.step .no{font-family:"Anton",sans-serif;font-size:2.4rem;line-height:1;color:var(--yellow)}
+.step h4{font-size:1.1rem;font-weight:800;margin:8px 0 5px}
+.step p{color:var(--muted);margin:0;font-size:.95rem;font-weight:500}
+@media(max-width:900px){.loves{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.loves{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+
+/* ---------- gallery ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 34px}
+.filters button{border:1.5px solid #4a4a44;border-radius:999px;padding:8px 21px;font-weight:800;background:transparent;color:var(--ink);transition:background .15s ease,color .15s ease,border-color .15s ease}
+.filters button:hover{border-color:var(--yellow);color:var(--yellow)}
+.filters button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#000}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;align-items:start}
+.work{background:transparent;border:0;text-align:left;padding:0;color:var(--ink);display:flex;flex-direction:column;width:100%}
+.work .poster{overflow:hidden;position:relative;display:block;width:100%;border-radius:16px;background:var(--panel2);border:1.5px solid var(--line)}
+.work:hover .poster{border-color:var(--yellow)}
+.work .poster img{width:100%;aspect-ratio:9/11;object-fit:cover;object-position:top center;transition:transform .45s ease}
+.work:hover .poster img{transform:scale(1.045)}
+.work .tag{position:absolute;top:12px;left:12px;z-index:2;background:var(--yellow);border-radius:999px;
+  color:#000;font-size:.78rem;font-weight:900;padding:4px 13px}
+.work .meta{padding:15px 4px 0;display:block}
+.work h3{font-family:"Anton","Hind Siliguri",sans-serif;font-size:1.45rem;line-height:1.15;letter-spacing:.02em}
+body[data-lang="bn"] .work h3{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.work .meta p{color:var(--muted);margin:5px 0 0;font-size:.95rem;line-height:1.6;font-weight:500}
+.work .open{margin-top:10px;font-weight:900;color:var(--yellow);display:inline-flex;gap:6px;align-items:center;border-bottom:2px solid #4a4430}
+.work[hidden]{display:none}
+@media(max-width:980px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.work-grid{gap:22px 13px}.work h3{font-size:1.14rem}.work .meta p{font-size:.87rem}}
+
+/* ---------- facebook posts ---------- */
+.post-filters{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 30px}
+.post-filters button{border:1.5px solid #4a4a44;border-radius:999px;padding:8px 21px;font-weight:800;background:transparent;color:var(--ink);transition:background .15s ease,color .15s ease,border-color .15s ease}
+.post-filters button:hover{border-color:var(--yellow);color:var(--yellow)}
+.post-filters button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#000}
+.fb-profile{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:space-between;
+  border:1.5px solid var(--line);border-radius:18px;padding:20px 24px;background:var(--panel);margin-top:36px}
+.fb-profile .who{display:flex;gap:16px;align-items:center;min-width:0}
+.fb-profile .f-ic{flex:none;width:52px;height:52px;border-radius:50%;background:#1877f2;color:#fff;
+  display:grid;place-items:center;font-family:"Anton",sans-serif;font-size:1.9rem;line-height:1;padding-top:8px}
+.fb-profile b{font-size:1.2rem;display:block;line-height:1.3}
+.fb-profile small{color:var(--muted);font-weight:700;font-family:"Space Mono",monospace;font-size:.82rem;overflow-wrap:anywhere}
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.post{border:1.5px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.post:hover{border-color:var(--yellow)}
+.post[hidden]{display:none}
+.post .thumb{position:relative;display:block;background:var(--panel2)}
+.post .thumb img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 32%}
+.post .thumb-plain{aspect-ratio:4/5;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;
+  background:repeating-linear-gradient(-45deg,#101010 0 14px,#0a0a0a 14px 28px)}
+.post .thumb-plain .big-date{font-family:"Anton",sans-serif;font-size:clamp(2.4rem,4vw,3.4rem);line-height:.95;color:transparent;
+  -webkit-text-stroke:2px #8f8a7a;text-transform:uppercase}
+.post .thumb-plain .big-date em{font-style:normal;color:var(--yellow);-webkit-text-stroke:0}
+.post .thumb-plain svg{width:54px;height:54px;color:var(--yellow);flex:none}
+.post .thumb-plain svg.white{color:var(--ink)}
+.post .tag{position:absolute;top:12px;left:12px;z-index:2;background:var(--yellow);border-radius:999px;
+  color:#000;font-size:.78rem;font-weight:900;padding:4px 13px}
+.post .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.post .date{font-family:"Space Mono","Hind Siliguri",monospace;color:var(--yellow);font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+.post h3{font-family:"Anton","Hind Siliguri",sans-serif;font-size:1.4rem;line-height:1.2;margin-top:6px}
+body[data-lang="bn"] .post h3{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.post p{color:var(--muted);margin:7px 0 0;font-size:.95rem;font-weight:500;flex:1}
+.post .fb-link{margin-top:16px;font-weight:900;color:var(--yellow);text-decoration:none;display:inline-flex;gap:6px;align-items:center;
+  border-bottom:2px solid #4a4430;align-self:flex-start;padding-bottom:2px}
+.post .fb-link:hover{border-color:var(--yellow)}
+@media(max-width:980px){.post-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.post-grid{grid-template-columns:1fr}.fb-profile .btn{width:100%;justify-content:center}}
+
+/* ---------- closing ---------- */
+.talk{text-align:center}
+.talk .giant2{font-family:"Anton","Hind Siliguri",sans-serif;text-transform:uppercase;line-height:.9;
+  font-size:clamp(3.2rem,11vw,9rem);letter-spacing:.01em;color:#fff}
+body[data-lang="bn"] .talk .giant2{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.talk .giant2 .tan{color:var(--yellow)}
+.talk .sub{color:var(--muted);font-weight:700;font-size:1.08rem;margin-top:16px}
+.closing{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,64px);align-items:center;margin-top:56px}
+.closing figure{margin:0;transform:rotate(-2.5deg)}
+.closing figure img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:14px 18px 0 rgba(255,213,0,.9)}
+.closing figcaption{text-align:center;font-family:"Space Mono","Hind Siliguri",monospace;font-weight:700;color:var(--yellow);margin-top:20px;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+.closing p{color:var(--muted);font-size:1.05rem;font-weight:500}
+.closing p b{color:var(--ink)}
+.closing .big-quote{font-family:"Anton","Hind Siliguri",sans-serif;font-size:clamp(1.7rem,3.6vw,2.4rem);color:#fff;line-height:1.25}
+body[data-lang="bn"] .closing .big-quote{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.closing .big-quote span{color:var(--yellow)}
+@media(max-width:860px){.closing{grid-template-columns:1fr}.closing figure{max-width:380px;margin-inline:auto;width:100%}}
+.contact{margin-top:64px;border-radius:24px;padding:clamp(30px,5.5vw,54px);background:var(--yellow);color:#000;position:relative;overflow:hidden}
+.contact::after{content:"TMH";position:absolute;right:-.08em;bottom:-.32em;font-family:"Anton",sans-serif;
+  font-size:11rem;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(0,0,0,.35);pointer-events:none}
+.contact h2{font-family:"Anton","Hind Siliguri",sans-serif;font-size:clamp(2rem,5vw,3.4rem);max-width:22ch;position:relative;z-index:1;text-transform:uppercase}
+body[data-lang="bn"] .contact h2{font-family:"Hind Siliguri",sans-serif;font-weight:700;text-transform:none}
+.contact p{color:#33301c;margin:14px 0 26px;max-width:38rem;position:relative;z-index:1;font-weight:600;font-size:1.04rem}
+.contact p b{color:#000}
+.contact-btns{display:flex;flex-wrap:wrap;gap:13px;position:relative;z-index:1}
+.contact .btn-black{background:#000;color:var(--yellow);border-color:#000}
+.contact .btn-black:hover{background:#1c1c1c}
+.copy-btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:999px;padding:12px 28px;
+  border:2px solid #000;background:transparent;color:#000;min-height:50px;transition:transform .18s ease,background .18s ease}
+.copy-btn:hover{transform:translateY(-2px);background:rgba(0,0,0,.08)}
+
+footer{margin-top:80px;border-top:2px solid var(--yellow);padding:26px 0 18px;font-weight:600;color:var(--muted);position:relative;z-index:1}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;align-items:center}
+footer .fbrand{font-family:"Anton",sans-serif;font-size:1.25rem;color:#fff;letter-spacing:.04em}
+footer .fbrand em{font-style:normal;color:var(--yellow)}
+footer a{font-weight:800;color:var(--ink);text-decoration:none;border-bottom:2px solid #4a4430}
+footer a:hover{border-color:var(--yellow);color:var(--yellow)}
+footer b{color:var(--yellow)}
+
+/* lightbox + toast */
+dialog{border:0;padding:0;background:transparent;max-width:min(920px,94vw);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(4px)}
+.lb{position:relative;background:var(--panel);color:var(--ink);border:1.5px solid var(--line);border-radius:20px;overflow:hidden;display:grid;
+  grid-template-columns:.85fr 1.15fr;max-height:92dvh;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.lb img{width:100%;height:100%;max-height:92dvh;object-fit:cover;object-position:top center}
+.lb-body{padding:clamp(22px,4vw,40px);overflow:auto}
+.lb-body .tag{display:inline-block;background:var(--yellow);border-radius:999px;padding:4px 15px;font-weight:900;font-size:.85rem;color:#000}
+.lb-body h3{font-family:"Anton","Hind Siliguri",sans-serif;font-size:2.2rem;margin:14px 0 6px;line-height:1.12}
+body[data-lang="bn"] .lb-body h3{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.lb-body p{color:var(--muted);font-weight:500}
+.lb-body ul{padding-left:1.15rem;color:var(--muted);font-weight:500}
+.lb-close{margin-top:14px;background:var(--yellow);color:#000;border:2px solid var(--yellow);border-radius:999px;padding:11px 32px;font-weight:900}
+@media(max-width:680px){.lb{grid-template-columns:1fr}.lb img{max-height:46dvh;object-position:center 25%}}
+/* ---------- install app (PWA) ---------- */
+.nav-install{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--yellow);background:transparent;
+  color:var(--yellow);border-radius:999px;padding:6px 14px;min-height:38px;font-weight:900;font-size:.84rem;white-space:nowrap}
+.nav-install:hover{background:var(--yellow);color:#000}
+.nav-install svg{width:16px;height:16px;flex:none}
+@media(max-width:430px){.nav-install{padding:6px 10px}.nav-install .lbl{display:none}}
+.btn-install{background:var(--yellow);color:#000}
+.btn-install:hover{background:#ffe14d}
+.btn-install svg{width:19px;height:19px;flex:none}
+[data-install][hidden]{display:none!important}
+.install-bar{position:fixed;left:50%;z-index:65;width:min(560px,calc(100vw - 24px));
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,140%);transition:transform .35s ease;
+  display:flex;align-items:center;gap:13px;background:rgba(10,10,10,.96);backdrop-filter:blur(8px);
+  border:2px solid var(--yellow);border-radius:20px;padding:12px 12px 12px 14px;
+  box-shadow:0 18px 44px rgba(0,0,0,.65)}
+.install-bar.show{transform:translate(-50%,0)}
+.install-bar img{width:50px;height:50px;border-radius:13px;flex:none;border:1.5px solid var(--line)}
+.install-bar .ib-text{min-width:0;flex:1}
+.install-bar .ib-text b{display:block;font-size:1rem;line-height:1.3}
+.install-bar .ib-text small{color:var(--muted);font-weight:700;font-size:.84rem;line-height:1.4;display:block}
+.install-bar .ib-btn{flex:none;background:var(--yellow);color:#000;border:2px solid var(--yellow);border-radius:999px;
+  padding:10px 22px;font-weight:900;min-height:46px}
+.install-bar .ib-btn:hover{background:#ffe14d}
+.install-bar .ib-x{flex:none;width:38px;height:38px;min-height:38px;border-radius:50%;border:1.5px solid #4a4a44;
+  background:transparent;color:var(--muted);font-size:1.05rem;line-height:1;display:grid;place-items:center}
+.install-bar .ib-x:hover{border-color:var(--yellow);color:var(--yellow)}
+@media(max-width:480px){.install-bar{gap:10px;padding:10px}.install-bar img{width:44px;height:44px}
+  .install-bar .ib-btn{padding:9px 15px}.install-bar .ib-text b{font-size:.94rem}}
+.install-sheet{background:var(--panel);color:var(--ink);border:2px solid var(--yellow);border-radius:22px;
+  padding:clamp(22px,4.5vw,36px);max-height:92dvh;overflow:auto}
+.install-sheet .is-head{display:flex;gap:16px;align-items:center}
+.install-sheet .is-head img{width:64px;height:64px;border-radius:16px;border:1.5px solid var(--line)}
+.install-sheet h3{font-family:"Anton","Hind Siliguri",sans-serif;font-size:1.7rem;line-height:1.15}
+body[data-lang="bn"] .install-sheet h3{font-family:"Hind Siliguri",sans-serif;font-weight:700}
+.install-sheet .is-sub{color:var(--muted);font-weight:600;margin:14px 0 0}
+.install-sheet h4{margin:24px 0 8px;font-size:1rem;font-weight:900;color:var(--yellow);letter-spacing:.04em}
+.install-sheet ol{margin:0;padding-left:1.35rem;color:var(--muted);font-weight:600;display:grid;gap:7px}
+.install-sheet ol b{color:var(--ink)}
+.install-sheet .is-close{margin-top:26px;background:var(--yellow);color:#000;border:2px solid var(--yellow);
+  border-radius:999px;padding:11px 34px;font-weight:900}
+.toast{position:fixed;left:50%;bottom:calc(112px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,16px);background:var(--yellow);color:#000;font-weight:900;border-radius:999px;padding:12px 27px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body data-lang="bn">
+
+<div class="icon-bg" id="iconBg" aria-hidden="true"></div>
+<div class="hud" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
+
+<nav aria-label="Main menu / প্রধান মেনু">
+  <div class="nav-in">
+    <a class="nav-brand" href="#top">TMH <em>TAPU</em></a>
+    <div class="nav-links">
+      <a href="#about"><span class="bn">আমি</span><span class="en">About</span></a>
+      <a href="#career"><span class="bn">কর্মজীবন</span><span class="en">Career</span></a>
+      <a href="#gallery"><span class="bn">ছবি</span><span class="en">Gallery</span></a>
+      <a href="#posts"><span class="bn">ফেসবুক পোস্ট</span><span class="en">FB Posts</span></a>
+      <a href="#closing"><span class="bn">যোগাযোগ</span><span class="en">Contact</span></a>
+    </div>
+    <button type="button" class="nav-install" data-install aria-label="অ্যাপ ইনস্টল / Install app">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+      <span class="lbl"><span class="bn">অ্যাপ ইনস্টল</span><span class="en">Install app</span></span>
+    </button>
+    <div class="lang-toggle" role="group" aria-label="Language / ভাষা">
+      <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang-btn" data-set-lang="bn" aria-pressed="true">বাংলা</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <span class="ring" aria-hidden="true"></span>
+  <span class="hero-hud cam" aria-hidden="true">F5.6&nbsp;&nbsp;ISO 400&nbsp;&nbsp;1/60&nbsp;&nbsp;RAW</span>
+  <span class="vert-text" aria-hidden="true">Mathbaria · Pirojpur · Bangladesh</span>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="type-block" aria-hidden="true">Tanbir Mahmud Hoque — known to everyone as TMH Tapu. Marketing Officer at Arafat Hospital, Mathbaria, Pirojpur. Community health outreach, specialist physician campaigns, patient coordination, hospital branding. Before that, telecom site power and technician team lead. Design, video and web projects built from a phone. History videos in Bangla with verified facts. B+ blood donor.</p>
+      <h1 class="giant" aria-label="TMH TAPU">
+        <span class="row row1" aria-hidden="true"><span class="r1">T</span><span class="r2">M</span><span class="r3">H</span><span class="yr">’26</span></span>
+        <span class="row row2" aria-hidden="true"><span class="r4">T</span><span class="r5">A</span><span class="r6">P</span><span class="r2">U</span></span>
+      </h1>
+      <div class="hero-smileys" aria-hidden="true">
+        <span class="arrow">→</span>
+        <svg class="smiley" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3"><circle cx="24" cy="24" r="20"/><circle cx="17" cy="20" r="1.6" fill="currentColor"/><circle cx="31" cy="20" r="1.6" fill="currentColor"/><path d="M15 30c2.5 3.5 5.5 5 9 5s6.5-1.5 9-5" stroke-linecap="round"/></svg>
+        <svg class="smiley" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3"><circle cx="24" cy="24" r="20"/><path d="M13 20h8M27 20h8" stroke-linecap="round"/><path d="M15 31c2.5 3 5.5 4.5 9 4.5s6.5-1.5 9-4.5" stroke-linecap="round"/></svg>
+        <svg class="smiley" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3"><circle cx="24" cy="24" r="20"/><path d="M12 14l7 3M36 14l-7 3" stroke-linecap="round"/><circle cx="17" cy="22" r="1.6" fill="currentColor"/><circle cx="31" cy="22" r="1.6" fill="currentColor"/><path d="M15 36c2.5-3.5 5.5-5 9-5s6.5 1.5 9 5" stroke-linecap="round"/></svg>
+        <span class="battery"><i></i></span>
+        <span class="hex-badge">TMH<br>TAPU</span>
+      </div>
+      <p class="manifesto">
+        <span class="bn">কাজটা যত্ন করে।<br>তথ্য ঠিক রেখে।<br>বাংলায়, <span class="dim">নিজের মতো করে।</span><br>&gt;&gt; TMH TAPU</span>
+        <span class="en">Work done with care.<br>Facts kept right.<br>In Bangla, <span class="dim">my own way.</span><br>&gt;&gt; TMH TAPU</span>
+      </p>
+    </div>
+    <figure class="hero-portrait">
+      <img src="assets/img2.jpg" alt="কালো ব্যাকগ্রাউন্ডে লাল আলোয় TMH Tapu-র পোর্ট্রেট / Portrait of TMH Tapu under red light on a black background">
+      <figcaption>TMH Tapu — <span class="bn">তপু</span><span class="en">EST. 2000</span></figcaption>
+    </figure>
+  </div>
+  <div class="hero-name">
+    <span class="who"><span class="bn">তানবীর মাহমুদ হক</span><span class="en">Tanbir Mahmud Hoque</span></span>
+    <span class="role"><span class="bn"><b>Marketing Officer</b> ও designer · Arafat Hospital · মঠবাড়িয়া, পিরোজপুর</span><span class="en"><b>Marketing Officer</b> &amp; designer · Arafat Hospital · Mathbaria, Pirojpur</span></span>
+  </div>
+  <div class="hero-cta">
+    <button type="button" class="btn btn-install" data-install>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+      <span class="bn">ফোনে অ্যাপ ইনস্টল করুন</span><span class="en">Install the app on your phone</span>
+    </button>
+    <a class="btn btn-black" href="#about"><span class="bn">আমাকে জানুন ↓</span><span class="en">Get to know me ↓</span></a>
+    <a class="btn btn-ghost" href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener"><span class="bn">ফেসবুক প্রোফাইল ↗</span><span class="en">Facebook profile ↗</span></a>
+    <a class="btn btn-ghost" href="#gallery"><span class="bn">আমার ছবি দেখুন</span><span class="en">See my photos</span></a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><small><span class="bn">জন্ম</span><span class="en">Born</span></small><b><span class="bn">২৭ অক্টোবর ২০০০</span><span class="en">27 October 2000</span></b></div>
+    <div class="stat"><small><span class="bn">এখন থাকি</span><span class="en">Based in</span></small><b><span class="bn">মঠবাড়িয়া, পিরোজপুর</span><span class="en">Mathbaria, Pirojpur</span></b></div>
+    <div class="stat"><small><span class="bn">পেশা</span><span class="en">Profession</span></small><b>Marketing Officer · Arafat Hospital</b></div>
+    <div class="stat"><small><span class="bn">রক্তের গ্রুপ</span><span class="en">Blood group</span></small><b><span class="bn">B+ · রক্তদাতা</span><span class="en">B+ · Blood donor</span></b></div>
+    <div class="stat"><small><span class="bn">প্রিয় বিষয়</span><span class="en">Interests</span></small><b><span class="bn">ইতিহাস, সিনেমা, গেমিং</span><span class="en">History, cinema, gaming</span></b></div>
+  </div>
+</header>
+
+<main>
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <span class="sec-kicker">01 · about me</span>
+  <div class="intro-grid">
+    <div class="idcard-wrap">
+      <div class="lanyard" aria-hidden="true"><span class="clip"></span></div>
+      <div class="idcard">
+        <img src="assets/img3.jpg" alt="Tanbir Mahmud Hoque (TMH Tapu) — portrait / পোর্ট্রেট">
+        <div class="id-name">TMH TAPU</div>
+        <div class="id-role">Marketing Officer</div>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="intro-copy">
+      <h2 class="hi"><span class="bn">হাই, আমি <span class="tan">তপু</span></span><span class="en">HI, I'm <span class="tan">Tapu</span></span></h2>
+      <div class="bn">
+        <p>আসসালামু আলাইকুম! আমি <b>তানবীর মাহমুদ হক</b>, সবার কাছে <b>TMH Tapu</b>। জন্ম ২৭ অক্টোবর ২০০০, বাড়ি তুষখালী, মঠবাড়িয়া, পিরোজপুর — এখন থাকি মঠবাড়িয়াতেই। ডিজাইন, ভিডিও আর ওয়েব প্রজেক্ট বানাতে ভালোবাসি।</p>
+        <p>পেশায় আমি <b>Arafat Hospital, Mathbaria</b>-তে <b>Marketing Officer</b> — community health outreach, specialist physician campaigns, patient coordination, promotional content, hospital branding ও medical visiting cards আমার কাজ। এর আগে টেলিকম খাতে <b>site power management</b> ও <b>Technician Team Lead</b> হিসেবে কাজ করেছি, আর 2020–2021-এ <b>Carrier Saudi Service Ltd</b>-এ <b>Store Keeper</b> ছিলাম। পাশাপাশি <b>BA/BSS final year</b>-এ history ও political science পড়ছি।</p>
+        <p>কাজের বাইরে ইতিহাস, সিনেমা আর গেমিং আমার প্রিয় বিষয়। মোবাইল থেকেই বেশিরভাগ ডিজাইন, ভিডিও আর ওয়েবের কাজ করি — Canva, CapCut, Google AI Studio, Replit, Blogger আর Google Sheets আমার প্রতিদিনের টুল।</p>
+      </div>
+      <div class="en">
+        <p>Hello! I am <b>Tanbir Mahmud Hoque</b>, known to everyone as <b>TMH Tapu</b>. Born on 27 October 2000, my home is Tushkhali, Mathbaria, Pirojpur — and I now live in Mathbaria. I love making design, video and web projects.</p>
+        <p>I work as a <b>Marketing Officer</b> at <b>Arafat Hospital, Mathbaria</b> — community health outreach, specialist physician campaigns, patient coordination, promotional content, hospital branding and medical visiting cards. Before that I worked in telecom <b>site power management</b> as a <b>Technician Team Lead</b>, and in 2020–2021 as a <b>Store Keeper</b> at <b>Carrier Saudi Service Ltd</b>. I am also a <b>BA/BSS final-year</b> student of history and political science.</p>
+        <p>Outside work, history, cinema and gaming are my favourite subjects. Most of my design, video and web work happens from my phone — Canva, CapCut, Google AI Studio, Replit, Blogger and Google Sheets are my everyday tools.</p>
+      </div>
+      <ul class="about-points">
+        <li><span class="sq"></span><span><span class="bn">হাসপাতালের প্রচারণা ও রোগী সমন্বয়ে সরাসরি কাজ</span><span class="en">Hands-on hospital promotion and patient coordination</span></span></li>
+        <li><span class="sq"></span><span><span class="bn">মোবাইল থেকেই ডিজাইন, ভিডিও আর ওয়েব প্রজেক্ট বানাই</span><span class="en">Design, video and web projects — built from my phone</span></span></li>
+        <li><span class="sq"></span><span><span class="bn">ইতিহাসের ভিডিও যাচাই করা তথ্যে, বাংলায় বানাই</span><span class="en">History videos in Bangla, with verified facts</span></span></li>
+        <li><span class="sq"></span><span><span class="bn">B+ রক্তদাতা — প্রয়োজনে পাশে দাঁড়ানোকে দায়িত্ব মনে করি</span><span class="en">B+ blood donor — standing by people in need is a duty</span></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- experience / education / contact columns -->
+  <div class="cols3" id="career">
+    <div class="col">
+      <h3><span class="bn">কাজের অভিজ্ঞতা</span><span class="en">Experience</span></h3>
+      <div class="entry">
+        <h4>Marketing Officer</h4>
+        <span class="when"><span class="bn">বর্তমান</span><span class="en">Present</span></span>
+        <p class="bn"><b>Arafat Hospital, Mathbaria, Pirojpur</b> — community health outreach, specialist physician campaigns, patient coordination, promotional content, hospital branding ও medical visiting cards।</p>
+        <p class="en"><b>Arafat Hospital, Mathbaria, Pirojpur</b> — community health outreach, specialist physician campaigns, patient coordination, promotional content, hospital branding and medical visiting cards.</p>
+      </div>
+      <div class="entry">
+        <h4>Telecom Site Power Management / Technician Team Lead</h4>
+        <span class="when"><span class="bn">এর আগে</span><span class="en">Previously</span></span>
+        <p class="bn"><b>Metal Plus Limited, SARBS Communications Ltd, Fair And Appropriate Technology Ltd, Hs Engineering Technology</b> — AC/DC power, rectifiers, battery banks ও generator operations।</p>
+        <p class="en"><b>Metal Plus Limited, SARBS Communications Ltd, Fair And Appropriate Technology Ltd, Hs Engineering Technology</b> — AC/DC power, rectifiers, battery banks and generator operations.</p>
+      </div>
+      <div class="entry">
+        <h4>Store Keeper</h4>
+        <span class="when">2020 — 2021</span>
+        <p class="bn"><b>Carrier Saudi Service Ltd</b> — বিদেশে কাজের অভিজ্ঞতা।</p>
+        <p class="en"><b>Carrier Saudi Service Ltd</b> — work experience abroad.</p>
+      </div>
+    </div>
+    <div class="col">
+      <h3><span class="bn">শিক্ষাগত যোগ্যতা</span><span class="en">Education</span></h3>
+      <div class="entry">
+        <h4>BA / BSS — <span class="bn">স্নাতক (চলমান)</span><span class="en">Bachelor's (ongoing)</span></h4>
+        <span class="when">Final Year</span>
+        <p>History &amp; Political Science</p>
+      </div>
+      <div class="entry">
+        <h4>HSC — Amanullah College</h4>
+        <span class="when">2019</span>
+        <p><span class="bn">বোর্ড</span><span class="en">Board</span>: Barishal Board · <span class="bn">বিভাগ</span><span class="en">Group</span>: Humanities</p>
+      </div>
+      <div class="entry">
+        <h4>SSC — Israb Ali High School</h4>
+        <span class="when">2016</span>
+        <p><span class="bn">বোর্ড</span><span class="en">Board</span>: Sylhet Board · <span class="bn">বিভাগ</span><span class="en">Group</span>: Commerce</p>
+      </div>
+      <div class="entry">
+        <h4><span class="bn">ভাষা</span><span class="en">Languages</span></h4>
+        <p class="bn"><b>বাংলা</b> — মাতৃভাষা (Native) · <b>English</b> — দক্ষ (Proficient)</p>
+        <p class="en"><b>Bangla</b> — Native · <b>English</b> — Proficient</p>
+      </div>
+    </div>
+    <div class="col">
+      <h3><span class="bn">যোগাযোগ</span><span class="en">Contact</span></h3>
+      <ul class="contact-lines">
+        <li><span class="ic" style="background:#1877f2">f</span><a href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener">facebook.com/Tanbirmahmudhoque</a></li>
+        <li><span class="ic" style="background:#2a2a2a;border:1.5px solid #555">⌖</span><span><span class="bn">মঠবাড়িয়া, পিরোজপুর, বাংলাদেশ</span><span class="en">Mathbaria, Pirojpur, Bangladesh</span></span></li>
+        <li><span class="ic" style="background:#e34a4a">♥</span><span><span class="bn">B+ রক্তদাতা</span><span class="en">B+ blood donor</span></span></li>
+      </ul>
+      <h3 style="margin-top:38px">Softwares</h3>
+      <div class="softwares" aria-label="Software I use / যেসব সফটওয়্যারে কাজ করি">
+        <span class="sw-canva" title="Canva">Ca</span><span class="sw-capcut" title="CapCut">Cc</span>
+        <span class="sw-ai" title="Google AI Studio">Ai</span><span class="sw-sheets" title="Google Sheets">Sh</span>
+        <span class="sw-replit" title="Replit">Re</span><span class="sw-blogger" title="Blogger">Bl</span>
+      </div>
+      <p class="soft-note">Canva · CapCut · Google AI Studio · Google Sheets · Replit · Blogger</p>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><small><span class="bn">পুরো নাম</span><span class="en">Full name</span></small><b><span class="bn">তানবীর মাহমুদ হক</span><span class="en">Tanbir Mahmud Hoque</span></b></div>
+    <div class="fact"><small><span class="bn">পরিচিত নাম</span><span class="en">Known as</span></small><b>TMH Tapu</b></div>
+    <div class="fact"><small><span class="bn">জন্ম</span><span class="en">Born</span></small><b><span class="bn">২৭ অক্টোবর ২০০০</span><span class="en">27 October 2000</span></b></div>
+    <div class="fact"><small><span class="bn">বাড়ি / এলাকা</span><span class="en">Hometown</span></small><b><span class="bn">তুষখালী, মঠবাড়িয়া, পিরোজপুর</span><span class="en">Tushkhali, Mathbaria, Pirojpur</span></b></div>
+    <div class="fact"><small><span class="bn">দেশ</span><span class="en">Country</span></small><b><span class="bn">বাংলাদেশ</span><span class="en">Bangladesh</span></b></div>
+    <div class="fact"><small><span class="bn">ভাষা</span><span class="en">Languages</span></small><b><span class="bn">বাংলা (মাতৃভাষা), English</span><span class="en">Bangla (native), English</span></b></div>
+    <div class="fact"><small><span class="bn">রক্তের গ্রুপ</span><span class="en">Blood group</span></small><b><span class="bn">B+ (রক্তদাতা)</span><span class="en">B+ (blood donor)</span></b></div>
+    <div class="fact"><small>Facebook</small><b><a href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener">facebook.com/Tanbirmahmudhoque ↗</a></b></div>
+  </div>
+
+  <h3 class="subhead"><span class="bn">আমার <span class="tan">দক্ষতা</span></span><span class="en">My <span class="tan">Skills</span></span></h3>
+  <div class="skills">
+    <span>Community Health Outreach</span><span>Specialist Physician Campaigns</span>
+    <span>Patient Coordination</span><span>Promotional Content</span>
+    <span>Hospital Branding</span><span>Medical Visiting Cards</span>
+    <span>AC/DC Power Management</span><span>Rectifier Systems</span>
+    <span>Battery Banks</span><span>Generator Operations</span>
+    <span>Alarm Monitoring</span><span>Preventive Maintenance</span>
+    <span>Electrical Safety</span>
+  </div>
+</section>
+
+<!-- ============ MY WORLD ============ -->
+<section id="world">
+  <span class="sec-kicker">02 · my world</span>
+  <h2 class="outline-head"><span class="bn">আমার <span class="fill">জগৎ</span></span><span class="en">My <span class="fill">World</span></span></h2>
+  <p class="sec-lead"><span class="bn">যা যা নিয়ে আমার দিন কাটে, যা যা আমাকে টানে — সবই এখানে।</span><span class="en">Everything that fills my days and pulls me in — it's all here.</span></p>
+  <div class="loves">
+    <div class="love"><span class="no">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+      <h3><span class="bn">ইতিহাসের ভিডিও</span><span class="en">History Videos</span></h3>
+      <p class="bn">মুক্তিযুদ্ধের কম-জানা লড়াই আর শহীদদের নিয়ে ভিডিও — যাচাই করা তথ্যে, বাংলায়। তারিখ, নাম, সংখ্যা আর পতাকা-মানচিত্র সব ঠিক রাখাটা আমার কাছে খুব জরুরি।</p>
+      <p class="en">Videos on lesser-known battles of the Liberation War and the martyrs — in Bangla, with verified facts. Dates, names, numbers, flag and map must all be right.</p></div>
+    <div class="love"><span class="no">02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg></span>
+      <h3><span class="bn">সিনেমা ও সুপারহিরো</span><span class="en">Cinema &amp; Superheroes</span></h3>
+      <p class="bn">হিরোদের সুপার পাওয়ার আর সিনেমার মোড় নিয়ে ভাবা, বোঝা আর ভিডিও বানানো।</p>
+      <p class="en">Thinking about heroes' super powers and plot twists — and making videos about them.</p></div>
+    <div class="love"><span class="no">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+      <h3><span class="bn">গ্রামবাংলা ও মাঠের কাজ</span><span class="en">Rural Bengal &amp; Field Work</span></h3>
+      <p class="bn">গ্রামের রাস্তা, তালগাছ আর মাঠ — মানুষের কাছে পৌঁছে যাওয়াই আমার কাজের অংশ।</p>
+      <p class="en">Village roads, palm trees and fields — reaching people where they are is part of my work.</p></div>
+    <div class="love"><span class="no">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>
+      <h3><span class="bn">নিজের ছবি, নানা স্টাইল</span><span class="en">My Photo, Many Styles</span></h3>
+      <p class="bn">মুখটা আমারই, স্টাইল বদলায় — সামুরাই, অ্যানিমে, লাল ব্যাকগ্রাউন্ড।</p>
+      <p class="en">The face stays mine, the style changes — samurai, anime, red backgrounds.</p></div>
+    <div class="love"><span class="no">05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+      <h3><span class="bn">ভিডিও বানানো</span><span class="en">Making Videos</span></h3>
+      <p class="bn">ভয়েস, সাবটাইটেল আর কভার ছবি মিলিয়ে পুরো ভিডিও প্যাকেজ নিজেই সাজাই।</p>
+      <p class="en">Voice, subtitles and cover art — I put the whole video package together myself.</p></div>
+    <div class="love"><span class="no">06</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <h3><span class="bn">গান আর অ্যালবামের আবহ</span><span class="en">Music &amp; Album Vibes</span></h3>
+      <p class="bn">নিজের ছবি দিয়ে গান-অ্যালবাম স্টাইলের ছোট ভিডিও বানাতে ভালো লাগে।</p>
+      <p class="en">I enjoy making short song-album-style videos from my own photos.</p></div>
+    <div class="love"><span class="no">07</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg></span>
+      <h3><span class="bn">B+ রক্তদাতা</span><span class="en">B+ Blood Donor</span></h3>
+      <p class="bn">আমার রক্তের গ্রুপ B+। কারো জরুরি প্রয়োজনে রক্ত দিয়ে পাশে দাঁড়ানোকে আমি দায়িত্ব মনে করি — ফেসবুকেও রক্তদাতা হিসেবে নিজের পরিচয়টা জানিয়ে রেখেছি, যাতে প্রয়োজনে কেউ খুঁজে পায়।</p>
+      <p class="en">My blood group is B+. Donating blood in someone's emergency is a responsibility I take seriously — I've shared that on Facebook too, so people can find me when they need help.</p></div>
+    <div class="love"><span class="no">08</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg></span>
+      <h3><span class="bn">গেমিং</span><span class="en">Gaming</span></h3>
+      <p class="bn">গেমের জগৎ আর চ্যালেঞ্জ নিয়ে আমার বেশ আগ্রহ — অবসরে গেমিংই আমার প্রিয় সময় কাটানো।</p>
+      <p class="en">Game worlds and challenges fascinate me — gaming is a favourite way to spend free time.</p></div>
+    <div class="love"><span class="no">09</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span>
+      <h3><span class="bn">হাসি আর হাসির পোস্ট</span><span class="en">Laughter &amp; Funny Posts</span></h3>
+      <p class="bn">কাজের ফাঁকে হাসির পোস্ট — নিজে হাসা আর বন্ধুদের হাসানো, দুটোই আমার স্বভাব।</p>
+      <p class="en">Funny posts between work — laughing myself and making friends laugh is just my nature.</p></div>
+  </div>
+
+  <h3 class="subhead"><span class="bn">আমি যেভাবে <span class="tan">ভাবি</span></span><span class="en">How I <span class="tan">Think</span></span></h3>
+  <div class="steps">
+    <div class="step"><div class="no">01</div>
+      <h4><span class="bn">তথ্য ঠিক রাখা</span><span class="en">Get the facts right</span></h4>
+      <p class="bn">ইতিহাসের ভিডিও বানালে তারিখ, নাম, সংখ্যা যাচাই করে — ভুল শেখানো চলবে না।</p>
+      <p class="en">When I make a history video, dates, names and numbers are verified — no teaching wrong facts.</p></div>
+    <div class="step"><div class="no">02</div>
+      <h4><span class="bn">বাংলায় কনটেন্ট</span><span class="en">Content in Bangla</span></h4>
+      <p class="bn">ভিডিও যেটাই হোক, বানাব বাংলায় — নিজের মানুষের ভাষায়।</p>
+      <p class="en">Whatever the video, I'll make it in Bangla — my people's language.</p></div>
+    <div class="step"><div class="no">03</div>
+      <h4><span class="bn">নিজের পরিচয়</span><span class="en">My own identity</span></h4>
+      <p class="bn">ছবিতে মুখটা আমারই থাকবে, শেষে সই থাকবে — Copyright: Tmh Tapu।</p>
+      <p class="en">The face in the photo stays mine, and the sign-off stays — Copyright: Tmh Tapu.</p></div>
+    <div class="step"><div class="no">04</div>
+      <h4><span class="bn">যত্ন করে করা</span><span class="en">Done with care</span></h4>
+      <p class="bn">ভুল চোখে পড়লে ঠিক করে তবেই শেষ — আধা-খেঁচড়া কিছু নয়।</p>
+      <p class="en">If I spot a flaw, I fix it before finishing — nothing half-done.</p></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <span class="sec-kicker">03 · my pictures</span>
+  <h2 class="outline-head"><span class="bn">আমার <span class="fill">ছবি</span></span><span class="en">Gal<span class="fill">lery</span></span></h2>
+  <p class="sec-lead"><span class="bn">আমার নিজের ছবি আর বানানো ভিডিওর কভার — যেকোনোটায় ট্যাপ করলেই বড় করে দেখা যাবে।</span><span class="en">My own photos and covers of my videos — tap any one to see it big.</span></p>
+  <div class="filters" role="group" aria-label="Filter / ধরন">
+    <button type="button" data-filter="all" aria-pressed="true"><span class="bn">সব</span><span class="en">All</span></button>
+    <button type="button" data-filter="history" aria-pressed="false"><span class="bn">ইতিহাস</span><span class="en">History</span></button>
+    <button type="button" data-filter="entertainment" aria-pressed="false"><span class="bn">সিনেমা ও মজা</span><span class="en">Cinema &amp; Fun</span></button>
+    <button type="button" data-filter="portrait" aria-pressed="false"><span class="bn">আমার ছবি</span><span class="en">My Photos</span></button>
+  </div>
+  <div class="work-grid" id="workGrid"></div>
+</section>
+
+<!-- ============ FACEBOOK POSTS ============ -->
+<section id="posts">
+  <span class="sec-kicker">04 · facebook posts</span>
+  <h2 class="outline-head"><span class="bn">ফেসবুক <span class="fill">পোস্ট</span></span><span class="en">FB <span class="fill">Posts</span></span></h2>
+  <p class="sec-lead"><span class="bn">নভেম্বর–ডিসেম্বর ২০২৬-এ আমার ফেসবুকে দেওয়া পোস্ট, ছবি আর রিল — সিনেমা, ইতিহাস, গেমিং, হাসির পোস্ট আর এলাকার খবর।</span><span class="en">My Facebook posts, photos and reels from November–December 2026 — cinema, history, gaming, funny posts and local news.</span></p>
+
+  <div class="fb-profile">
+    <div class="who">
+      <span class="f-ic" aria-hidden="true">f</span>
+      <span><b>Tanbir Mahmud Hoque</b><small>facebook.com/Tanbirmahmudhoque</small></span>
+    </div>
+    <a class="btn btn-black" href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener"><span class="bn">প্রোফাইল খুলুন ↗</span><span class="en">Open profile ↗</span></a>
+  </div>
+
+  <div class="post-filters" role="group" aria-label="Filter posts / পোস্টের ধরন">
+    <button type="button" data-post-filter="all" aria-pressed="true"><span class="bn">সব পোস্ট</span><span class="en">All posts</span></button>
+    <button type="button" data-post-filter="reel" aria-pressed="false"><span class="bn">রিল</span><span class="en">Reels</span></button>
+    <button type="button" data-post-filter="photo" aria-pressed="false"><span class="bn">ছবি</span><span class="en">Photos</span></button>
+    <button type="button" data-post-filter="post" aria-pressed="false"><span class="bn">লেখা পোস্ট</span><span class="en">Text posts</span></button>
+  </div>
+  <div class="post-grid" id="postGrid"></div>
+</section>
+
+<!-- ============ CLOSING / CONTACT ============ -->
+<section id="closing">
+  <span class="sec-kicker">05 · final words</span>
+  <div class="talk">
+    <h2 class="giant2"><span class="bn">শেষ <span class="tan">কথা</span></span><span class="en">Let's <span class="tan">Talk</span></span></h2>
+    <p class="sub"><span class="bn">কাজ বা ছবি নিয়ে কথা বলতে চাইলে ফেসবুকে আসুন!</span><span class="en">Want to talk about work or photos? Come say hello on Facebook!</span></p>
+  </div>
+
+  <div class="closing">
+    <figure>
+      <img src="assets/img4.jpg" alt="TMH Tapu-র সামুরাই স্টাইলের পোর্ট্রেট / Samurai-style portrait of TMH Tapu">
+      <figcaption><span class="bn">সামুরাই তপু</span><span class="en">Samurai Tapu</span></figcaption>
+    </figure>
+    <div>
+      <p class="bn">আমি তপু — Arafat Hospital-এ Marketing Officer, পাশাপাশি ডিজাইন, ভিডিও আর ওয়েব প্রজেক্ট বানাই। হাসপাতালের প্রচারণা থেকে নিজের ছবি পর্যন্ত, সব কাজই যত্ন করে করি।</p>
+      <p class="en">I am Tapu — Marketing Officer at Arafat Hospital, and I also make design, video and web projects. From hospital promotion to my own photos, I do every piece of work with care.</p>
+      <p class="bn">আমার বানানো প্রতিটা ভিডিওর শেষে থাকে আমার সই — <b>Copyright: Tmh Tapu</b>।</p>
+      <p class="en">Every video I make ends with my signature — <b>Copyright: Tmh Tapu</b>.</p>
+      <p class="big-quote"><span class="bn">“কাজটা যত্ন করে, <span>নিজের মতো করে।</span>”</span><span class="en">“Work done with care, <span>my own way.</span>”</span></p>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h2><span class="bn">আমাকে খুঁজে পেতে চাইলে</span><span class="en">Want to find me?</span></h2>
+    <p class="bn">ফেসবুকেই আমাকে সবচেয়ে সহজে পাবেন — <b>Tanbir Mahmud Hoque</b> নামের প্রোফাইলে আমার ইতিহাসের ভিডিও, সিনেমা আর গেমিং নিয়ে পোস্ট, হাসির পোস্ট আর ছবি সব সেখানেই থাকে। B+ রক্তের প্রয়োজনে রক্তদাতা হিসেবেও সেখানে আমাকে খুঁজে পাওয়া যাবে।</p>
+    <p class="en">Facebook is the easiest place to find me — on the <b>Tanbir Mahmud Hoque</b> profile you'll find my history videos, cinema and gaming posts, funny posts and photos. If you need B+ blood, you can reach me there as a donor too.</p>
+    <div class="contact-btns">
+      <a class="btn btn-black" href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener"><span class="bn">ফেসবুক প্রোফাইল খুলুন ↗</span><span class="en">Open Facebook profile ↗</span></a>
+      <button class="copy-btn" type="button" id="copyName">⧉ <span class="bn">নামটা কপি করুন — TMH Tapu</span><span class="en">Copy my name — TMH Tapu</span></button>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span class="fbrand">TMH <em>TAPU</em></span>
+    <span>Tanbir Mahmud Hoque · <span class="bn">মঠবাড়িয়া, পিরোজপুর</span><span class="en">Mathbaria, Pirojpur</span></span>
+    <a href="https://facebook.com/Tanbirmahmudhoque" target="_blank" rel="noopener">Facebook ↗</a>
+    <span><b>Copyright: Tmh Tapu</b></span>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-labelledby="lbTitle">
+  <div class="lb">
+    <img id="lbImg" alt="">
+    <div class="lb-body">
+      <span class="tag" id="lbTag"></span>
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+      <ul id="lbPoints"></ul>
+      <button class="lb-close" type="button" id="lbClose">বন্ধ করুন / Close</button>
+    </div>
+  </div>
+</dialog>
+<div class="install-bar" id="installBar" role="region" aria-label="Install TMH Tapu app / TMH Tapu অ্যাপ ইনস্টল করুন">
+  <img src="assets/img5.png" alt="" width="50" height="50">
+  <div class="ib-text">
+    <b>TMH Tapu <span class="bn">অ্যাপ</span><span class="en">app</span></b>
+    <small><span class="bn">হোম স্ক্রিনে রাখুন — অ্যাপের মতো খুলবে</span><span class="en">Keep it on your home screen — opens like an app</span></small>
+  </div>
+  <button type="button" class="ib-btn" data-install><span class="bn">ইনস্টল</span><span class="en">Install</span></button>
+  <button type="button" class="ib-x" id="installBarClose" aria-label="বন্ধ করুন / Close">✕</button>
+</div>
+
+<dialog id="installSheet" aria-labelledby="installSheetTitle">
+  <div class="install-sheet">
+    <div class="is-head">
+      <img src="assets/img6.png" alt="TMH Tapu app icon / অ্যাপ আইকন" width="64" height="64">
+      <h3 id="installSheetTitle"><span class="bn">TMH Tapu অ্যাপ ইনস্টল করুন</span><span class="en">Install the TMH Tapu app</span></h3>
+    </div>
+    <p class="is-sub"><span class="bn">ইনস্টল করলে হোম স্ক্রিনে TMH Tapu আইকন আসবে আর অ্যাপের মতো খুলবে। একবার লোড হলে ছবিগুলো ফোনে সেভ (cache) হয়ে থাকে।</span><span class="en">Once installed, the TMH Tapu icon sits on your home screen and opens like an app. After the first load the photos are cached on the phone.</span></p>
+    <div class="bn">
+      <h4>Android (Chrome)</h4>
+      <ol>
+        <li>এই পেজটা <b>Chrome</b>-এ খুলুন।</li>
+        <li>উপরে ডানদিকের <b>⋮ মেনু</b>তে চাপ দিন।</li>
+        <li><b>Install app</b> বা <b>Add to Home screen</b> বেছে নিন, তারপর <b>Install / Add</b> চাপুন।</li>
+      </ol>
+      <h4>iPhone (Safari)</h4>
+      <ol>
+        <li>এই পেজটা <b>Safari</b>-তে খুলুন।</li>
+        <li>নিচের <b>Share</b> বাটনে চাপ দিন।</li>
+        <li><b>Add to Home Screen</b> বেছে নিয়ে <b>Add</b> চাপুন।</li>
+      </ol>
+    </div>
+    <div class="en">
+      <h4>Android (Chrome)</h4>
+      <ol>
+        <li>Open this page in <b>Chrome</b>.</li>
+        <li>Tap the <b>⋮ menu</b> at the top right.</li>
+        <li>Choose <b>Install app</b> or <b>Add to Home screen</b>, then tap <b>Install / Add</b>.</li>
+      </ol>
+      <h4>iPhone (Safari)</h4>
+      <ol>
+        <li>Open this page in <b>Safari</b>.</li>
+        <li>Tap the <b>Share</b> button.</li>
+        <li>Choose <b>Add to Home Screen</b>, then tap <b>Add</b>.</li>
+      </ol>
+    </div>
+    <button type="button" class="is-close" id="installSheetClose"><span class="bn">বুঝেছি</span><span class="en">Got it</span></button>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* floating outline icons — mostly smiley / sad faces, yellow / white only, no colour */
+(function(){
+  var box=document.getElementById('iconBg');
+  if(!box)return;
+  /* face icons: smiley, sad and friends — these dominate the background */
+  var faces=[
+    '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 14.5c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.3 7.2l2.9 1.3M17.7 7.2l-2.9 1.3"/><circle cx="9" cy="11" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="11" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 17c.8-1.2 2-1.8 3.5-1.8s2.7.6 3.5 1.8"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.2 10.2c.8-1.1 2.4-1.1 3.2 0M14.6 10.2c.8-1.1 2.4-1.1 3.2 0"/><path d="M8 13.6h8c0 2.9-1.8 4.9-4 4.9s-4-2-4-4.9Z"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.5 10h3"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 14.5c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M3.6 9.2h16.8l-1.1 3.9a2 2 0 0 1-1.9 1.4h-2.5a2 2 0 0 1-1.8-1.2L12 11.7l-1.1 1.6a2 2 0 0 1-1.8 1.2H6.6a2 2 0 0 1-1.9-1.4Z"/><path d="M9 17.2c.8.9 1.8 1.3 3 1.3s2.2-.4 3-1.3"/>',
+    '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.6" r="1.9"/>',
+    '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 15.8h7"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.3 7.2l2.9 1.3M17.7 7.2l-2.9 1.3"/><path d="M6.8 11.2c.7.7 2 .7 2.7 0M14.5 11.2c.7.7 2 .7 2.7 0"/><path d="M5.6 13.2c.9 1.1.9 2.2 0 3-.9-.8-.9-1.9 0-3ZM18.4 13.2c.9 1.1.9 2.2 0 3-.9-.8-.9-1.9 0-3Z"/><path d="M9 17.2c.7-.9 1.7-1.3 3-1.3s2.3.4 3 1.3"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.5 10.4c.8.8 2.2.8 3 0M14.5 10.4c.8.8 2.2.8 3 0"/><circle cx="12" cy="15.4" r="1.4"/>',
+    '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="9.6" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="9.6" r="1.1" fill="currentColor" stroke="none"/><path d="M8.2 13.8c.9 1.1 2.2 1.7 3.8 1.7s2.9-.6 3.8-1.7"/><path d="M10.4 15.3v2.4a1.6 1.6 0 0 0 3.2 0v-2.4"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M7.2 8.7l2.6 2.6M9.8 8.7l-2.6 2.6M14.2 8.7l2.6 2.6M16.8 8.7l-2.6 2.6"/><path d="M8.6 16.2c1-.7 1.7.6 2.7 0s1.7.6 2.7 0"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6.2 10.6c.8-1.1 2.4-1.1 3.2 0M14.6 10.6c.8-1.1 2.4-1.1 3.2 0"/><path d="M8.5 14.3c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/>'
+  ];
+  /* a few other outline icons mixed in, far fewer than the faces */
+  var others=[
+    '<polygon points="12 3 14.7 8.6 20.8 9.4 16.4 13.7 17.5 19.8 12 16.9 6.5 19.8 7.6 13.7 3.2 9.4 9.3 8.6"/>',
+    '<path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7 5.4 5 7.8 5c1.7 0 3.3.9 4.2 2.3C12.9 5.9 14.5 5 16.2 5c2.4 0 4.3 2 4.3 4.6 0 3.6-3.5 6.9-8.5 10.9Z"/>',
+    '<rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/>',
+    '<polygon points="13 2 4 14 11 14 9.5 22 20 9.5 13 9.5"/>',
+    '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+    '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/>'
+  ];
+  var seed=20261220;
+  function rnd(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;}
+  var cols=window.innerWidth<640?5:8;
+  var rows=7;
+  var frag=document.createDocumentFragment();
+  for(var r=0;r<rows;r++){
+    for(var c=0;c<cols;c++){
+      var isFace=rnd()<0.78; /* ~4 of every 5 floating icons is a face */
+      var pool=isFace?faces:others;
+      var s=document.createElement('span');
+      s.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+pool[Math.floor(rnd()*pool.length)]+'</svg>';
+      s.style.color=rnd()<0.62?'#ffd500':'#f5f3ec';
+      var size=(isFace?42:34)+rnd()*54; /* faces a touch bigger so they read */
+      s.style.left=((c+rnd()*0.85)/cols*100).toFixed(2)+'%';
+      s.style.top=((r+rnd()*0.85)/rows*100).toFixed(2)+'%';
+      s.style.setProperty('--s',size.toFixed(0)+'px');
+      s.style.setProperty('--o',(0.2+rnd()*0.26).toFixed(2));
+      s.style.setProperty('--d',(5+rnd()*5.5).toFixed(2)+'s');
+      s.style.setProperty('--dl',(-rnd()*8).toFixed(2)+'s');
+      s.style.setProperty('--r',(6+rnd()*14).toFixed(1)+'deg');
+      s.style.setProperty('--sw',(5+rnd()*11).toFixed(1)+'px');
+      frag.appendChild(s);
+    }
+  }
+  box.appendChild(frag);
+})();
+
+var works=[
+ {cat:"portrait",img:"assets/img7.jpg",
+  bn:{tag:"আমার ছবি",title:"সূর্যমুখী ও লাল",alt:"লাল ব্যাকগ্রাউন্ডে বড় সূর্যমুখীর সামনে সানগ্লাস পরে বসা TMH Tapu, গলায় আইডি কার্ড",
+   short:"লাল ব্যাকগ্রাউন্ড আর সূর্যমুখী নিয়ে আমার স্টাইলিশ ছবি।",
+   desc:"লাল ব্যাকগ্রাউন্ডে বড় সূর্যমুখীর সামনে সানগ্লাস পরে বসা আমার ছবি — গলায় আইডি কার্ড।",
+   points:["স্টাইলিশ পোর্ট্রেট"]},
+  en:{tag:"My Photo",title:"Sunflower & Red",alt:"TMH Tapu in sunglasses seated before a large sunflower on a red background, wearing an ID card",
+   short:"My stylish photo with a red background and a sunflower.",
+   desc:"Seated in sunglasses before a large sunflower on a red background, wearing my ID card.",
+   points:["Stylish portrait"]}},
+ {cat:"portrait",img:"assets/img8.jpg",
+  bn:{tag:"আমার ছবি",title:"ফরমাল পোর্ট্রেট",alt:"সাদা ব্যাকগ্রাউন্ডে নেভি শার্ট পরা TMH Tapu-র ফরমাল পোর্ট্রেট",
+   short:"সাদা ব্যাকগ্রাউন্ডে নেভি শার্টে আমার ফরমাল ছবি।",
+   desc:"সাদা ব্যাকগ্রাউন্ডে নেভি শার্ট পরা আমার ফরমাল পোর্ট্রেট — প্রোফাইল আর অফিসিয়াল কাজে ব্যবহারের মতো।",
+   points:["ফরমাল পোর্ট্রেট"]},
+  en:{tag:"My Photo",title:"Formal Portrait",alt:"Formal portrait of TMH Tapu in a navy shirt on a white background",
+   short:"My formal photo in a navy shirt on a white background.",
+   desc:"A formal portrait in a navy shirt on a white background — suited to profiles and official use.",
+   points:["Formal portrait"]}},
+ {cat:"portrait",img:"assets/img9.jpg",
+  bn:{tag:"মাঠের কাজ",title:"গ্রামের রাস্তায়",alt:"তালগাছ ঘেরা গ্রামের রাস্তায় মোটরসাইকেলের পাশে কয়েকজনের সঙ্গে কথা বলছেন TMH Tapu, পাশে ধানক্ষেত",
+   short:"গ্রামের রাস্তায় মোটরসাইকেল থামিয়ে মানুষের সঙ্গে কথা বলছি।",
+   desc:"তালগাছ আর ধানক্ষেত ঘেরা গ্রামের রাস্তায় মোটরসাইকেলের পাশে দাঁড়িয়ে মানুষের সঙ্গে কথা বলার মুহূর্ত। মাঠে গিয়ে মানুষের কাছে পৌঁছানোই আমার কাজের অংশ।",
+   points:["মাঠের কাজের ছবি"]},
+  en:{tag:"Field Work",title:"On a Village Road",alt:"TMH Tapu talking with people beside a motorcycle on a palm-lined village road next to paddy fields",
+   short:"Stopped on a village road, talking with people.",
+   desc:"A moment talking with people beside my motorcycle on a village road lined with palm trees and paddy fields. Reaching people in the field is part of my work.",
+   points:["Field-work photo"]}},
+ {cat:"portrait",img:"assets/img10.jpg",
+  bn:{tag:"আমার ছবি",title:"3D কার্টুন স্টাইল",alt:"নীল চেক শার্ট পরা TMH Tapu-র 3D কার্টুন স্টাইলের ছবি, হাত ভাঁজ করে হাসছেন",
+   short:"নীল চেক শার্টে আমার 3D কার্টুন স্টাইলের ছবি।",
+   desc:"নিজের মুখ ঠিক রেখে বানানো 3D কার্টুন স্টাইলের ছবি — নীল চেক শার্ট, হাত ভাঁজ করে হাসিমুখ।",
+   points:["3D কার্টুন স্টাইল"]},
+  en:{tag:"My Photo",title:"3D Cartoon Style",alt:"3D cartoon-style image of TMH Tapu in a blue check shirt, arms folded and smiling",
+   short:"My 3D cartoon-style image in a blue check shirt.",
+   desc:"A 3D cartoon-style version keeping my own face — blue check shirt, arms folded, smiling.",
+   points:["3D cartoon style"]}},
+ {cat:"portrait",img:"assets/img11.jpg",
+  bn:{tag:"আমার ছবি",title:"সিনেমাটিক পোর্ট্রেট",alt:"কালো জ্যাকেট আর মেরুন শার্ট পরা TMH Tapu-র সিনেমাটিক পোর্ট্রেট, হাতে ঘড়ি",
+   short:"কালো জ্যাকেট আর মেরুন শার্টে সিনেমাটিক লুকের ছবি।",
+   desc:"অন্ধকার ব্যাকগ্রাউন্ডে কালো জ্যাকেট আর মেরুন শার্ট পরা আমার সিনেমাটিক পোর্ট্রেট।",
+   points:["সিনেমাটিক লুক"]},
+  en:{tag:"My Photo",title:"Cinematic Portrait",alt:"Cinematic portrait of TMH Tapu in a black jacket and maroon shirt, wearing a watch",
+   short:"A cinematic-look photo in a black jacket and maroon shirt.",
+   desc:"My cinematic portrait in a black jacket and maroon shirt against a dark background.",
+   points:["Cinematic look"]}},
+ {cat:"portrait",img:"assets/img12.jpg",
+  bn:{tag:"আমার ছবি",title:"লাল আলোর পোর্ট্রেট",alt:"কালো ব্যাকগ্রাউন্ডে লাল আলোয় TMH Tapu-র পোর্ট্রেট, কালো শার্ট পরা",
+   short:"কালো ব্যাকগ্রাউন্ডে লাল আলোর ড্রামাটিক ছবি।",
+   desc:"কালো শার্ট পরে কালো ব্যাকগ্রাউন্ডে লাল আলোর ড্রামাটিক পোর্ট্রেট।",
+   points:["লাল আলোর লুক"]},
+  en:{tag:"My Photo",title:"Red Light Portrait",alt:"Portrait of TMH Tapu in a black shirt under red light on a black background",
+   short:"A dramatic red-light photo on a black background.",
+   desc:"A dramatic portrait in a black shirt under red light on a black background.",
+   points:["Red-light look"]}},
+ {cat:"portrait",img:"assets/img13.jpg",
+  bn:{tag:"আমার ছবি",title:"লাল আলো — আরেক ফ্রেম",alt:"কালো ব্যাকগ্রাউন্ডে লাল আলোয় TMH Tapu-র আরেকটি পোর্ট্রেট",
+   short:"লাল আলোর সিরিজের আরেকটি ফ্রেম।",
+   desc:"লাল আলোর পোর্ট্রেট সিরিজের আরেকটি ফ্রেম — কালো শার্ট, কালো ব্যাকগ্রাউন্ড।",
+   points:["লাল আলোর লুক"]},
+  en:{tag:"My Photo",title:"Red Light — Another Frame",alt:"Another portrait of TMH Tapu under red light on a black background",
+   short:"Another frame from the red-light series.",
+   desc:"Another frame from the red-light portrait series — black shirt, black background.",
+   points:["Red-light look"]}},
+ {cat:"entertainment",img:"assets/img14.jpg",
+  bn:{tag:"মজার ছবি",title:"মজার মুখ",alt:"লাল ব্যাকগ্রাউন্ডে মজার মুখের ভঙ্গির সাদা-কালো ছবি",
+   short:"হাসির পোস্টের জন্য রাখা মজার মুখের ছবি।",
+   desc:"লাল ব্যাকগ্রাউন্ডে মজার মুখের ভঙ্গির ছবি — হাসির পোস্টে ব্যবহারের জন্য আমার সংগ্রহে রাখা।",
+   points:["হাসির পোস্টের ছবি"]},
+  en:{tag:"Fun Photo",title:"Funny Face",alt:"Black-and-white funny-face expression photo on a red background",
+   short:"A funny-face photo kept for humorous posts.",
+   desc:"A funny-face expression on a red background — kept in my collection for humorous posts.",
+   points:["For funny posts"]}},
+ {cat:"history",img:"assets/img15.jpg",
+  bn:{tag:"ইতিহাস · ১৯৭১",title:"কামালপুর যুদ্ধ",alt:"কামালপুর যুদ্ধ ভিডিওর থাম্বনেইল — লাল সূর্যের সামনে বাংলাদেশের পতাকা হাতে মুক্তিযোদ্ধা",
+   short:"১৯৭১-এর কামালপুর লড়াই নিয়ে আমার বাংলা ইতিহাস ভিডিও।",
+   desc:"মুক্তিযুদ্ধের কামালপুর যুদ্ধ নিয়ে আমি সাজিয়েছি আড়াই মিনিটের ভিডিও। পতাকা, মানচিত্র আর সরঞ্জাম সব যাচাই করে দেখানো হয়েছে, যাতে কম-জানা এই ইতিহাসটা সবাই ঠিকভাবে জানতে পারে।",
+   points:["দৈর্ঘ্য: ২ মিনিট ২৭ সেকেন্ড · 1080×1920","ভয়েসের তালে তালে বাংলা সাবটাইটেল","ফেসবুক রিল হিসেবে প্রকাশিত"]},
+  en:{tag:"History · 1971",title:"The Battle of Kamalpur",alt:"Thumbnail of the Kamalpur battle video — a freedom fighter holding the Bangladesh flag before a red sun",
+   short:"My Bangla history video on the 1971 battle of Kamalpur.",
+   desc:"I covered the Kamalpur battle of the Liberation War in a two-and-a-half-minute video. Flag, map and equipment were all verified, so everyone can learn this lesser-known history correctly.",
+   points:["Length: 2 min 27 sec · 1080×1920","Bangla subtitles timed to the voice","Published as a Facebook reel"]}},
+ {cat:"entertainment",img:"assets/img16.jpg",
+  bn:{tag:"সিনেমা",title:"Avengers: Doomsday ব্যাখ্যা",alt:"Avengers Doomsday ভিডিওর কভার — সিংহাসনে বসা ডক্টর ডুম, মাল্টিভার্সের রাজা",
+   short:"মাল্টিভার্সের রাজা ডক্টর ডুম — সব হিরো কি বিপদে? আমার সিনেমা ব্যাখ্যার ভিডিও।",
+   desc:"Avengers: Doomsday নিয়ে বাংলায় আমার সিনেমা-ব্যাখ্যার ভিডিও। হিরোদের সুপার পাওয়ার আর সিনেমার মোড়গুলো এমনভাবে সাজানো, যাতে যারা সিনেমাটা দেখেননি তারাও মজা করে বুঝতে পারেন।",
+   points:["দৈর্ঘ্য: ৪ মিনিট ৩৫ সেকেন্ড · 1080×1920","সিংহাসনের কভার ছবিসহ সাজানো"]},
+  en:{tag:"Cinema",title:"Avengers: Doomsday Explained",alt:"Cover of the Avengers Doomsday video — Doctor Doom on his throne, king of the multiverse",
+   short:"Doctor Doom, king of the multiverse — are all the heroes in danger? My cinema explainer video.",
+   desc:"My Bangla explainer video on Avengers: Doomsday. The heroes' super powers and the film's twists are laid out so even those who haven't seen the film can enjoy and follow it.",
+   points:["Length: 4 min 35 sec · 1080×1920","Finished with the throne cover art"]}},
+ {cat:"portrait",img:"assets/img17.jpg",
+  bn:{tag:"আমার ছবি",title:"সামুরাই তপু",alt:"সামুরাই স্টাইলে TMH Tapu-র পোর্ট্রেট",
+   short:"নিজের মুখ ঠিক রেখে সামুরাই স্টাইলের আমার ছবি।",
+   desc:"নিজের ছবি থেকে বানানো সেমি-রিয়ালিস্টিক অ্যানিমে পোর্ট্রেট — মুখটা হুবহু আমার, স্টাইলটা সামুরাই। প্রোফাইলে দেওয়ার মতো স্কয়ার সংস্করণও আছে।",
+   points:["মুখের মিল ঠিক রেখে স্টাইল বদল","প্রোফাইল ছবির জন্য স্কয়ার সংস্করণ"]},
+  en:{tag:"My Photo",title:"Samurai Tapu",alt:"Samurai-style portrait of TMH Tapu",
+   short:"My photo in samurai style, keeping my own face.",
+   desc:"A semi-realistic anime portrait made from my own photo — the face is exactly mine, the style is samurai. There's a square version for profile pictures too.",
+   points:["Style changed, face kept true","Square version for profile photos"]}},
+ {cat:"portrait",img:"assets/img18.jpg",
+  bn:{tag:"আমার ছবি",title:"লাল ব্যাকগ্রাউন্ড পোর্ট্রেট",alt:"লাল ব্যাকগ্রাউন্ডে সূর্যমুখীর সামনে সানগ্লাস পরা TMH Tapu-র স্টাইলিশ পোর্ট্রেট",
+   short:"লাল ব্যাকগ্রাউন্ডের স্টাইলিশ ছবি আর গান-অ্যালবাম স্টাইলের ছোট ভিডিও।",
+   desc:"লাল ব্যাকগ্রাউন্ড আর সূর্যমুখী নিয়ে সাজানো আমার স্টাইলিশ ছবি। একই আবহে বানানো ৩০ সেকেন্ডের গান-অ্যালবাম স্টাইলের ভিডিওও আছে।",
+   points:["হাই-রেজোলিউশন ছবি","৩০ সেকেন্ডের অ্যালবাম-স্টাইল ভিডিও"]},
+  en:{tag:"My Photo",title:"Red Background Portrait",alt:"Stylish portrait of TMH Tapu in sunglasses before sunflowers on a red background",
+   short:"A stylish red-background photo and a song-album-style short video.",
+   desc:"My stylish photo with a red background and sunflowers, plus a 30-second song-album-style video in the same mood.",
+   points:["High-resolution photo","30-second album-style video"]}}
+];
+
+var lang='bn';
+var grid=document.getElementById('workGrid');
+var activeFilter='all';
+
+function renderWorks(){
+  grid.innerHTML='';
+  works.forEach(function(w,i){
+    var t=w[lang];
+    var b=document.createElement('button');
+    b.type='button';b.className='work';b.dataset.cat=w.cat;
+    b.hidden=!(activeFilter==='all'||w.cat===activeFilter);
+    b.setAttribute('aria-label',t.title);
+    b.innerHTML='<span class="poster"><img src="'+w.img+'" alt="'+t.alt+'" loading="lazy"><span class="tag">'+t.tag+'</span></span>'+
+      '<span class="meta"><h3>'+t.title+'</h3><p>'+t.short+'</p><span class="open">'+(lang==='bn'?'বড় করে দেখুন':'View larger')+' →</span></span>';
+    b.addEventListener('click',function(){openLb(i);});
+    grid.appendChild(b);
+  });
+}
+renderWorks();
+
+/* facebook posts — summarized from the Tanbir Mahmud Hoque profile, Nov–Dec 2026 */
+var FB_URL='https://facebook.com/Tanbirmahmudhoque';
+var faceSvg={
+  happy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 14.5c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/></svg>',
+  sad:'<svg class="white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.3 7.2l2.9 1.3M17.7 7.2l-2.9 1.3"/><circle cx="9" cy="11" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="11" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 17c.8-1.2 2-1.8 3.5-1.8s2.7.6 3.5 1.8"/></svg>',
+  wink:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.5 10h3"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><path d="M8.5 14.5c.8 1.2 2 1.8 3.5 1.8s2.7-.6 3.5-1.8"/></svg>',
+  wow:'<svg class="white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.6" r="1.9"/></svg>'
+};
+var posts=[
+ {type:'photo',day:'18',mon:'Dec',img:'assets/img19.jpg',url:'https://facebook.com/61591748911933/posts/pfbid0LfwCHzuCD53rN8mNLn95UrXD3XP8iCqGQtdxDeUuzRo3vsXbsBRenUUjYJDvX5HHl/',
+  bn:{tag:'ছবি',date:'১৮ ডিসেম্বর ২০২৬',title:'সিনেমা পোর্ট্রেট — Doomsday',desc:'সিনেমা দেখতে গিয়ে তোলা আমার পোর্ট্রেট ছবি, ক্যাপশনে একটাই কথা — Doomsday।',alt:'সিনেমা পোর্ট্রেট ছবি — Doomsday পোস্টের ছবি'},
+  en:{tag:'Photo',date:'18 December 2026',title:'Cinema Portrait — Doomsday',desc:'My cinema portrait photo, with a one-word caption — Doomsday.',alt:'Cinema portrait photo from the Doomsday post'}},
+ {type:'reel',day:'17',mon:'Dec',img:'assets/img20.jpg',url:'https://facebook.com/reel/2596748207842613/',
+  bn:{tag:'রিল · ইতিহাস',date:'১৭ ডিসেম্বর ২০২৬',title:'কামালপুর যুদ্ধের রিল',desc:'১৯৭১-এর কামালপুর লড়াই নিয়ে আমার বাংলা ইতিহাস ভিডিও, ফেসবুক রিল হিসেবে প্রকাশিত।',alt:'কামালপুর যুদ্ধ ভিডিওর থাম্বনেইল'},
+  en:{tag:'Reel · History',date:'17 December 2026',title:'Kamalpur War Reel',desc:'My Bangla history video on the 1971 battle of Kamalpur, published as a Facebook reel.',alt:'Thumbnail of the Kamalpur battle video'}},
+ {type:'post',day:'13',mon:'Dec',face:'wink',url:'https://facebook.com/61591748911933/posts/pfbid02tHgTVmko2ipJSnyzT5BqGTTxd6UbfxTEMoxfwyxp3Bstj4NVRzhfBgJ49sqy7DFel/',
+  bn:{tag:'হাসির পোস্ট',date:'১৩ ডিসেম্বর ২০২৬',title:'ব্রেইনে নেটওয়ার্ক এরর',desc:'মাথা কাজ না করলে যা হয় — ব্রেইনের নেটওয়ার্ক এরর নিয়ে মজার পোস্ট।'},
+  en:{tag:'Funny Post',date:'13 December 2026',title:'Brain Network Error',desc:'When the brain stops working — a funny post about a network error in the brain.'}},
+ {type:'photo',day:'07',mon:'Dec',img:'assets/img21.jpg',url:'https://facebook.com/61591748911933/posts/pfbid0ofnkwrHoArGF6q8C8p3aRvnZxFEyiKmRzkHfiTbonwntFvwYqWaYbm6YtteXUpV8l/',
+  bn:{tag:'ছবি',date:'৭ ডিসেম্বর ২০২৬',title:'Intelligence made this photo',desc:'বুদ্ধি খাটিয়ে বানানো ছবি — ক্যাপশনেই তার গল্প।',alt:'Intelligence made this photo পোস্টের ছবি'},
+  en:{tag:'Photo',date:'7 December 2026',title:'Intelligence Made This Photo',desc:'A photo made with intelligence — the caption tells its story.',alt:'Photo from the Intelligence Made This Photo post'}},
+ {type:'photo',day:'05',mon:'Dec',img:'assets/img22.jpg',url:'https://facebook.com/61591748911933/posts/pfbid028fPijPwZUWa7jCKQNPedPD1EiVeYVRmsjb7r9g7gebBrtDBLqtDzmZk4zbw5bmMul/',
+  bn:{tag:'পোস্টার',date:'৫ ডিসেম্বর ২০২৬',title:'শ্রদ্ধাঞ্জলি পোস্টার',desc:'শ্রদ্ধা জানিয়ে বানানো পোস্টার পোস্ট।',alt:'শ্রদ্ধাঞ্জলি পোস্টারের ছবি'},
+  en:{tag:'Poster',date:'5 December 2026',title:'Tribute Poster',desc:'A poster post made in tribute.',alt:'Image of the tribute poster'}},
+ {type:'reel',day:'30',mon:'Nov',img:'assets/img23.jpg',url:'https://facebook.com/reel/1020924811069051/',
+  bn:{tag:'রিল',date:'৩০ নভেম্বর ২০২৬',title:'নদীর জীবনের রিল',desc:'নদীপাড়ের জীবন নিয়ে ছোট্ট রিল।',alt:'নদীর জীবনের রিলের ছবি'},
+  en:{tag:'Reel',date:'30 November 2026',title:'River Life Reel',desc:'A short reel on life by the river.',alt:'Still from the river life reel'}},
+ {type:'post',day:'27',mon:'Nov',img:'assets/img24.jpg',url:'https://facebook.com/61591748911933/posts/pfbid02MNLotztk7Txf8RMvgXPQsgPdXycWrVeGb23U6m4qNs1jSsqxpr8bWDiTBws83Byil/',
+  bn:{tag:'হাসির পোস্ট',date:'২৭ নভেম্বর ২০২৬',title:'হাসির পোস্ট',desc:'কাজের ফাঁকে বন্ধুদের হাসানোর পোস্ট।',alt:'২৭ নভেম্বরের হাসির পোস্টের ছবি'},
+  en:{tag:'Funny Post',date:'27 November 2026',title:'Funny Posts',desc:'Posts to make friends laugh, in between work.',alt:'Photo from the 27 November funny post'}},
+ {type:'photo',day:'23',mon:'Nov',img:'assets/img25.jpg',url:'https://facebook.com/61591748911933/posts/pfbid0r9HuPPektVGizvwqF4113k6nFAnbtq4tiPcGBmr4hnyaLhcMKCcBDxLFZ42945ACl/',
+  bn:{tag:'ছবি · কবিতা',date:'২৩ নভেম্বর ২০২৬',title:'ভালোবাসার কবিতার ছবি',desc:'ভালোবাসার কবিতা নিয়ে ছবির পোস্ট।',alt:'ভালোবাসার কবিতার ছবি'},
+  en:{tag:'Photo · Poem',date:'23 November 2026',title:'Love Poem Photo',desc:'A photo post with a love poem.',alt:'Love poem photo'}},
+ {type:'reel',day:'21',mon:'Nov',img:'assets/img26.jpg',url:'https://facebook.com/reel/1332405735647109/',
+  bn:{tag:'রিল · গেমিং',date:'২১ নভেম্বর ২০২৬',title:'GTA VI গেমিং রিল',desc:'GTA VI নিয়ে গেমিং রিল — গেমের জগৎ আমার প্রিয়।',alt:'GTA VI গেমিং রিলের ছবি'},
+  en:{tag:'Reel · Gaming',date:'21 November 2026',title:'GTA VI Gaming Reel',desc:'A gaming reel on GTA VI — game worlds are my thing.',alt:'Still from the GTA VI gaming reel'}},
+ {type:'post',day:'20',mon:'Nov',img:'assets/img27.jpg',url:'https://facebook.com/61591748911933/posts/pfbid02K5ykW8Wo6Fnw4LuSsUVcgs2tHiwajSTrAM7EVWHSrsuxSSoMHp9nUH3ck5Q5F7KXl/',
+  bn:{tag:'হাসির পোস্ট',date:'২০ নভেম্বর ২০২৬',title:'IShowSpeed লাইভ',desc:'IShowSpeed-এর লাইভ নিয়ে মজার পোস্ট।',alt:'IShowSpeed লাইভ পোস্টের ছবি'},
+  en:{tag:'Funny Post',date:'20 November 2026',title:'IShowSpeed Live',desc:'A funny post about IShowSpeed live.',alt:'Photo from the IShowSpeed live post'}},
+ {type:'post',day:'19',mon:'Nov',face:'happy',url:'https://facebook.com/61591748911933/posts/pfbid0CTzqU1QUDRUKeYUsnsn5YAeusF5zu3AbXPdPV5YXd22qNLhanDKXY26vmtdP6u2Cl/',
+  bn:{tag:'রক্তদাতা',date:'১৯ নভেম্বর ২০২৬',title:'B+ রক্তদাতা',desc:'আমার রক্তের গ্রুপ B+ — জরুরি প্রয়োজনে রক্তদাতা হিসেবে আমাকে খুঁজে পাওয়ার পোস্ট।'},
+  en:{tag:'Blood Donor',date:'19 November 2026',title:'B+ Blood Donor',desc:'My blood group is B+ — a post so people can find me as a donor in an emergency.'}},
+ {type:'reel',day:'18',mon:'Nov',img:'assets/img28.jpg',url:'https://facebook.com/reel/2142402869743328/',
+  bn:{tag:'রিল · খবর',date:'১৮ নভেম্বর ২০২৬',title:'ভান্ডারিয়ায় বাসে আগুন',desc:'ভান্ডারিয়ায় বাসে আগুনের ঘটনা নিয়ে খবরের রিল।',alt:'ভান্ডারিয়ায় বাসে আগুনের রিলের ছবি'},
+  en:{tag:'Reel · News',date:'18 November 2026',title:'Bhandaria Bus Fire',desc:'A news reel on the bus fire incident in Bhandaria.',alt:'Still from the Bhandaria bus fire reel'}},
+ {type:'post',day:'17',mon:'Nov',face:'happy',url:'https://facebook.com/61591748911933/posts/pfbid02EPAyh6psruMaBrhrpUdPbxe8PubHDjC7RSGYfpJn6YfAk1Ybx6PKNxapjdDKzMnel/',
+  bn:{tag:'আপডেট',date:'১৭ নভেম্বর ২০২৬',title:'ভ্রমণ রুট আপডেট',desc:'ভ্রমণের রুট নিয়ে আপডেট পোস্ট।'},
+  en:{tag:'Update',date:'17 November 2026',title:'Travel Route Update',desc:'An update post on a travel route.'}},
+ {type:'reel',day:'16',mon:'Nov',img:'assets/img29.jpg',url:'https://facebook.com/reel/1195809209566135/',
+  bn:{tag:'রিল',date:'১৬ নভেম্বর ২০২৬',title:'রিল',desc:'নভেম্বরের মাঝামাঝি দেওয়া আমার রিল।',alt:'১৬ নভেম্বরের রিলের ছবি'},
+  en:{tag:'Reel',date:'16 November 2026',title:'Reel',desc:'My reel from mid-November.',alt:'Still from the 16 November reel'}}
+];
+var postGrid=document.getElementById('postGrid');
+var activePostFilter='all';
+function renderPosts(){
+  postGrid.innerHTML='';
+  posts.forEach(function(p){
+    var t=p[lang];
+    var card=document.createElement('article');
+    card.className='post';
+    card.hidden=!(activePostFilter==='all'||p.type===activePostFilter);
+    var thumb=p.img
+      ? '<span class="thumb"><img src="'+p.img+'" alt="'+t.alt+'" loading="lazy"><span class="tag">'+t.tag+'</span></span>'
+      : '<span class="thumb thumb-plain"><span class="tag">'+t.tag+'</span><span class="big-date">'+p.day+' <em>'+p.mon+'</em></span>'+faceSvg[p.face]+'</span>';
+    card.innerHTML=thumb+
+      '<div class="body"><span class="date">'+t.date+'</span><h3>'+t.title+'</h3><p>'+t.desc+'</p>'+
+      '<a class="fb-link" href="'+(p.url||FB_URL)+'" target="_blank" rel="noopener">'+(lang==='bn'?'ফেসবুকে দেখুন':'View on Facebook')+' ↗</a></div>';
+    postGrid.appendChild(card);
+  });
+}
+renderPosts();
+document.querySelectorAll('[data-post-filter]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('[data-post-filter]').forEach(function(x){x.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    activePostFilter=btn.dataset.postFilter;
+    renderPosts();
+  });
+});
+
+var dlg=document.getElementById('lightbox');
+function openLb(i){
+  var w=works[i],t=w[lang];
+  document.getElementById('lbImg').src=w.img;
+  document.getElementById('lbImg').alt=t.alt;
+  document.getElementById('lbTag').textContent=t.tag;
+  document.getElementById('lbTitle').textContent=t.title;
+  document.getElementById('lbDesc').textContent=t.desc;
+  document.getElementById('lbPoints').innerHTML=t.points.map(function(p){return '<li>'+p+'</li>';}).join('');
+  document.getElementById('lbClose').textContent=(lang==='bn'?'বন্ধ করুন':'Close');
+  if(typeof dlg.showModal==='function'){dlg.showModal();}else{dlg.setAttribute('open','');}
+}
+document.getElementById('lbClose').addEventListener('click',function(){dlg.close();});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    activeFilter=btn.dataset.filter;
+    renderWorks();
+  });
+});
+
+function setLang(next){
+  lang=next;
+  document.body.setAttribute('data-lang',next);
+  document.documentElement.setAttribute('lang',next);
+  document.querySelectorAll('.lang-btn').forEach(function(b){
+    b.setAttribute('aria-pressed', b.dataset.setLang===next ? 'true' : 'false');
+  });
+  renderWorks();
+  renderPosts();
+}
+document.querySelectorAll('.lang-btn').forEach(function(b){
+  b.addEventListener('click',function(){setLang(b.dataset.setLang);});
+});
+
+var toast=document.getElementById('toast'),toastTimer;
+function showToast(msg){
+  toast.textContent=msg;toast.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2600);
+}
+function copyText(text,msg){
+  function done(){showToast(msg);}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}catch(e){showToast(text);}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,fallback);
+  }else{fallback();}
+}
+document.getElementById('copyName').addEventListener('click',function(){
+  copyText('TMH Tapu', lang==='bn'?'নামটা কপি হয়েছে — TMH Tapu ✓':'Name copied — TMH Tapu ✓');
+});
+
+/* ---------- installable app (PWA) + offline ---------- */
+(function(){
+  var bar=document.getElementById('installBar');
+  var sheet=document.getElementById('installSheet');
+  var deferredPrompt=null;
+  var barDismissed=false;
+  function isStandalone(){
+    return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||
+           (window.matchMedia&&window.matchMedia('(display-mode: fullscreen)').matches)||
+           window.navigator.standalone===true;
+  }
+  function showBar(){
+    if(!bar||barDismissed||isStandalone())return;
+    bar.classList.add('show');
+  }
+  function hideBar(){if(bar)bar.classList.remove('show');}
+  if(isStandalone()){
+    document.querySelectorAll('[data-install]').forEach(function(b){b.hidden=true;});
+  }else{
+    setTimeout(showBar,1600);
+  }
+  window.addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault();
+    deferredPrompt=e;
+    showBar();
+  });
+  window.addEventListener('appinstalled',function(){
+    deferredPrompt=null;
+    barDismissed=true;
+    hideBar();
+    document.querySelectorAll('[data-install]').forEach(function(b){b.hidden=true;});
+    showToast(lang==='bn'?'TMH Tapu অ্যাপ ইনস্টল হয়েছে ✓':'TMH Tapu app installed ✓');
+  });
+  function openSheet(){
+    if(typeof sheet.showModal==='function'){sheet.showModal();}
+    else{sheet.setAttribute('open','');}
+  }
+  function onInstall(){
+    if(isStandalone()){
+      showToast(lang==='bn'?'অ্যাপ থেকেই চলছে ✓':'Already running as the app ✓');
+      return;
+    }
+    if(deferredPrompt){
+      var promptEvent=deferredPrompt;
+      deferredPrompt=null;
+      promptEvent['prompt']();
+      if(promptEvent.userChoice){
+        promptEvent.userChoice.then(function(choice){
+          if(choice&&choice.outcome==='accepted'){hideBar();}
+          else{openSheet();}
+        }).catch(function(){openSheet();});
+      }
+    }else{
+      openSheet();
+    }
+  }
+  document.querySelectorAll('[data-install]').forEach(function(b){
+    b.addEventListener('click',onInstall);
+  });
+  document.getElementById('installBarClose').addEventListener('click',function(){
+    barDismissed=true;
+    hideBar();
+  });
+  document.getElementById('installSheetClose').addEventListener('click',function(){sheet.close();});
+  sheet.addEventListener('click',function(e){if(e.target===sheet)sheet.close();});
+
+  /* offline: service worker + precache of the page and its photos */
+  if('serviceWorker' in navigator){
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('data:application/javascript;base64,LyogVE1IIFRhcHUgcG9ydGZvbGlvIOKAlCBvZmZsaW5lIGNhY2hlLgogICBDYWNoZS1maXJzdCBmb3Igc2FtZS1vcmlnaW4gYXNzZXRzIHNvIHBob3RvcyBhbmQgaWNvbnMga2VlcAogICB3b3JraW5nIGFmdGVyIHRoZSBmaXJzdCB2aXNpdCwgZXZlbiB3aXRob3V0IGEgY29ubmVjdGlvbi4gKi8KdmFyIENBQ0hFID0gJ3RtaC10YXB1LXYxJzsKdmFyIENPUkUgPSBbCiAgJy4uLycsCiAgJy4vYXBwLWljb24tMTkyLnBuZycsCiAgJy4vYXBwLWljb24tNTEyLnBuZycsCiAgJy4vYXBwLWljb24tbWFza2FibGUtNTEyLnBuZycsCiAgJy4vYXBwbGUtdG91Y2gtaWNvbi5wbmcnLAogICcuL2Zhdmljb24tNjQucG5nJywKICAnLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCcsCiAgJy4vcmVkLWxpZ2h0LTEuanBnJywKICAnLi9yZWQtbGlnaHQtMi5qcGcnLAogICcuL2Zvcm1hbC1wb3J0cmFpdC5qcGcnLAogICcuL3NhbXVyYWkuanBnJywKICAnLi9zdW5mbG93ZXItdG9wdS5qcGcnLAogICcuL2NhcnRvb24tdG9wdS5qcGcnLAogICcuL2NpbmVtYXRpYy1wb3J0cmFpdC5qcGcnLAogICcuL3ZpbGxhZ2Utcm9hZC5qcGcnLAogICcuL3JlZC1wb3J0cmFpdC5qcGcnLAogICcuL2Z1bm55LWZhY2UuanBnJywKICAnLi9rYW1hbHB1ci5qcGcnLAogICcuL2Rvb21zZGF5LmpwZycsCiAgJy4vZmItZG9vbXNkYXkuanBnJywKICAnLi9mYi1rYW1hbHB1ci5qcGcnLAogICcuL2ZiLWludGVsbGlnZW5jZS5qcGcnLAogICcuL2ZiLXRyaWJ1dGUuanBnJywKICAnLi9mYi1yaXZlci5qcGcnLAogICcuL2ZiLWZ1bm55LTI3bm92LmpwZycsCiAgJy4vZmItbG92ZS1wb2VtLmpwZycsCiAgJy4vZmItZ3RhLmpwZycsCiAgJy4vZmItaXNob3dzcGVlZC5qcGcnLAogICcuL2ZiLWJ1cy1maXJlLmpwZycsCiAgJy4vZmItcmVlbC0xNm5vdi5qcGcnCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGluc3RhbGxpbmcgKi8gfSk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdhY3RpdmF0ZScsIGZ1bmN0aW9uIChldmVudCkgewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkudGhlbihmdW5jdGlvbiAoa2V5cykgewogICAgICByZXR1cm4gUHJvbWlzZS5hbGwoa2V5cy5tYXAoZnVuY3Rpb24gKGtleSkgewogICAgICAgIHJldHVybiBrZXkgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoa2V5KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLmNsaWVudHMuY2xhaW0oKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignZmV0Y2gnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICB2YXIgcmVxID0gZXZlbnQucmVxdWVzdDsKICBpZiAocmVxLm1ldGhvZCAhPT0gJ0dFVCcpIHJldHVybjsKICB2YXIgdXJsOwogIHRyeSB7IHVybCA9IG5ldyBVUkwocmVxLnVybCk7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuOyB9CiAgaWYgKHVybC5vcmlnaW4gIT09IHNlbGYubG9jYXRpb24ub3JpZ2luKSByZXR1cm47CiAgaWYgKHJlcS5tb2RlID09PSAnbmF2aWdhdGUnKSB7CiAgICBldmVudC5yZXNwb25kV2l0aCgKICAgICAgZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQoJy4uLycsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goJy4uLycsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pOwogICAgICB9KQogICAgKTsKICAgIHJldHVybjsKICB9CiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2gocmVxLCB7IGlnbm9yZVNlYXJjaDogdHJ1ZSB9KS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgdmFyIG5ldHdvcmsgPSBmZXRjaChyZXEpLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IGNhY2hlLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgLyogY2FjaGVkIGNvcHkgZmlyc3QgKG9mZmxpbmUtc2FmZSksIHJlZnJlc2hlZCBpbiB0aGUgYmFja2dyb3VuZCAqLwogICAgICByZXR1cm4gY2FjaGVkIHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=',{scope:'./'}).catch(function(){
+        return navigator.serviceWorker.register('data:application/javascript;base64,LyogVE1IIFRhcHUgcG9ydGZvbGlvIOKAlCBvZmZsaW5lIGNhY2hlLgogICBDYWNoZS1maXJzdCBmb3Igc2FtZS1vcmlnaW4gYXNzZXRzIHNvIHBob3RvcyBhbmQgaWNvbnMga2VlcAogICB3b3JraW5nIGFmdGVyIHRoZSBmaXJzdCB2aXNpdCwgZXZlbiB3aXRob3V0IGEgY29ubmVjdGlvbi4gKi8KdmFyIENBQ0hFID0gJ3RtaC10YXB1LXYxJzsKdmFyIENPUkUgPSBbCiAgJy4uLycsCiAgJy4vYXBwLWljb24tMTkyLnBuZycsCiAgJy4vYXBwLWljb24tNTEyLnBuZycsCiAgJy4vYXBwLWljb24tbWFza2FibGUtNTEyLnBuZycsCiAgJy4vYXBwbGUtdG91Y2gtaWNvbi5wbmcnLAogICcuL2Zhdmljb24tNjQucG5nJywKICAnLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCcsCiAgJy4vcmVkLWxpZ2h0LTEuanBnJywKICAnLi9yZWQtbGlnaHQtMi5qcGcnLAogICcuL2Zvcm1hbC1wb3J0cmFpdC5qcGcnLAogICcuL3NhbXVyYWkuanBnJywKICAnLi9zdW5mbG93ZXItdG9wdS5qcGcnLAogICcuL2NhcnRvb24tdG9wdS5qcGcnLAogICcuL2NpbmVtYXRpYy1wb3J0cmFpdC5qcGcnLAogICcuL3ZpbGxhZ2Utcm9hZC5qcGcnLAogICcuL3JlZC1wb3J0cmFpdC5qcGcnLAogICcuL2Z1bm55LWZhY2UuanBnJywKICAnLi9rYW1hbHB1ci5qcGcnLAogICcuL2Rvb21zZGF5LmpwZycsCiAgJy4vZmItZG9vbXNkYXkuanBnJywKICAnLi9mYi1rYW1hbHB1ci5qcGcnLAogICcuL2ZiLWludGVsbGlnZW5jZS5qcGcnLAogICcuL2ZiLXRyaWJ1dGUuanBnJywKICAnLi9mYi1yaXZlci5qcGcnLAogICcuL2ZiLWZ1bm55LTI3bm92LmpwZycsCiAgJy4vZmItbG92ZS1wb2VtLmpwZycsCiAgJy4vZmItZ3RhLmpwZycsCiAgJy4vZmItaXNob3dzcGVlZC5qcGcnLAogICcuL2ZiLWJ1cy1maXJlLmpwZycsCiAgJy4vZmItcmVlbC0xNm5vdi5qcGcnCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKENPUkUubWFwKGZ1bmN0aW9uICh1cmwpIHsKICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHVybCkuY2F0Y2goZnVuY3Rpb24gKCkgeyAvKiBrZWVwIGluc3RhbGxpbmcgKi8gfSk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdhY3RpdmF0ZScsIGZ1bmN0aW9uIChldmVudCkgewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkudGhlbihmdW5jdGlvbiAoa2V5cykgewogICAgICByZXR1cm4gUHJvbWlzZS5hbGwoa2V5cy5tYXAoZnVuY3Rpb24gKGtleSkgewogICAgICAgIHJldHVybiBrZXkgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoa2V5KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLmNsaWVudHMuY2xhaW0oKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignZmV0Y2gnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICB2YXIgcmVxID0gZXZlbnQucmVxdWVzdDsKICBpZiAocmVxLm1ldGhvZCAhPT0gJ0dFVCcpIHJldHVybjsKICB2YXIgdXJsOwogIHRyeSB7IHVybCA9IG5ldyBVUkwocmVxLnVybCk7IH0gY2F0Y2ggKGUpIHsgcmV0dXJuOyB9CiAgaWYgKHVybC5vcmlnaW4gIT09IHNlbGYubG9jYXRpb24ub3JpZ2luKSByZXR1cm47CiAgaWYgKHJlcS5tb2RlID09PSAnbmF2aWdhdGUnKSB7CiAgICBldmVudC5yZXNwb25kV2l0aCgKICAgICAgZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQoJy4uLycsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goJy4uLycsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pOwogICAgICB9KQogICAgKTsKICAgIHJldHVybjsKICB9CiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2gocmVxLCB7IGlnbm9yZVNlYXJjaDogdHJ1ZSB9KS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgdmFyIG5ldHdvcmsgPSBmZXRjaChyZXEpLnRoZW4oZnVuY3Rpb24gKHJlcykgewogICAgICAgIGlmIChyZXMgJiYgcmVzLm9rKSB7CiAgICAgICAgICB2YXIgY29weSA9IHJlcy5jbG9uZSgpOwogICAgICAgICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IGNhY2hlLnB1dChyZXEsIGNvcHkpOyB9KTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlczsKICAgICAgfSkuY2F0Y2goZnVuY3Rpb24gKCkgeyByZXR1cm4gY2FjaGVkOyB9KTsKICAgICAgLyogY2FjaGVkIGNvcHkgZmlyc3QgKG9mZmxpbmUtc2FmZSksIHJlZnJlc2hlZCBpbiB0aGUgYmFja2dyb3VuZCAqLwogICAgICByZXR1cm4gY2FjaGVkIHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=');
+      }).catch(function(){/* offline cache is best-effort */});
+    });
+  }
+  function precache(){
+    if(!('caches' in window)||!navigator.onLine)return;
+    var urls=['./','data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzA2MDYwNiIsImNhdGVnb3JpZXMiOlsic29jaWFsIiwiZW50ZXJ0YWlubWVudCJdLCJkZXNjcmlwdGlvbiI6IlRNSCBUQVBVIOKAlCBUYW5iaXIgTWFobXVkIEhvcXVlICjgpqTgpr7gpqjgpqzgp4DgprAg4Kau4Ka+4Ka54Kau4KeB4KamIOCmueCmlSkuIE1hcmtldGluZyBPZmZpY2VyLCBBcmFmYXQgSG9zcGl0YWwsIE1hdGhiYXJpYSwgUGlyb2pwdXIuIFBob3RvcywgRmFjZWJvb2sgcG9zdHMsIGNhcmVlciBhbmQgY29udGFjdCDigJQgRW5nbGlzaCAvIOCmrOCmvuCmguCmsuCmvuClpCIsImRpciI6Imx0ciIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwiaWNvbnMiOlt7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjE5MngxOTIiLCJzcmMiOiJhcHAtaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6ImFwcC1pY29uLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJwdXJwb3NlIjoibWFza2FibGUiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJhcHAtaWNvbi1tYXNrYWJsZS01MTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9XSwiaWQiOiIuLi8iLCJsYW5nIjoiYm4iLCJuYW1lIjoiVE1IIFRhcHUg4oCUIFRhbmJpciBNYWhtdWQgSG9xdWUiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0LXByaW1hcnkiLCJzY29wZSI6Ii4uLyIsInNob3J0X25hbWUiOiJUTUggVGFwdSIsInN0YXJ0X3VybCI6Ii4uLyIsInRoZW1lX2NvbG9yIjoiIzA2MDYwNiJ9','assets/img30.png','assets/img31.png',
+      'assets/img32.png','assets/img33.png','assets/img34.png'];
+    document.querySelectorAll('img[src]').forEach(function(img){
+      var src=img.getAttribute('src');
+      if(src&&src.indexOf('assets/')===0&&urls.indexOf(src)<0)urls.push(src);
+    });
+    works.forEach(function(w){if(urls.indexOf(w.img)<0)urls.push(w.img);});
+    posts.forEach(function(post){if(post.img&&urls.indexOf(post.img)<0)urls.push(post.img);});
+    caches.open('tmh-tapu-v1').then(function(cache){
+      urls.forEach(function(url){cache.add(url).catch(function(){});});
+    }).catch(function(){});
+  }
+  if(document.readyState==='complete'){setTimeout(precache,800);}
+  else{window.addEventListener('load',function(){setTimeout(precache,800);});}
+  window.addEventListener('offline',function(){
+    showToast(lang==='bn'?'অফলাইন আছেন':'You are offline');
+  });
+  window.addEventListener('online',function(){
+    showToast(lang==='bn'?'আবার অনলাইন ✓':'Back online ✓');
+    precache();
+  });
+})();
+</script>
+</body>
+</html>
